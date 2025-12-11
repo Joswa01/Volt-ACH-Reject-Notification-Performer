@@ -1,0 +1,16 @@
+﻿{
+  "Name": "AddCommentScreen",
+  "Type": "Screen",
+  "Id": "s3c4FX36tUqjcz_xhjRafA",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/s3c4FX36tUqjcz_xhjRafA",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/SW3z1yRbSEOBD-vdEOiG1Q",
+  "Created": "2025-12-08T07:39:04.9891538Z",
+  "Updated": "2025-12-08T08:01:37.638956Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dbJC06WwbE-eK6kN_xM7qw" Reference="uKr98G-8H0W1KiGgixwOQA/cwCf11EkXkOKVGMZpoN9MA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant" CVScreenId="107448e1-6d02-43b4-885d-26062397be49" CvTextArea="432, 255, 146, 25" CvTextArgument="My Merchants" CvType="Text" DesignTimeRectangle="434, 252, 144, 31" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H1' type='' class='page-header__title' aaname='My Merchants' check:innerText='My Merchants' /&gt;" Guid="c2a6bb94-ae9b-49b5-8225-ffc7fa430871" ScopeSelectorArgument="[brswMyMerchant.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2cc776df3965795009035ea80f1c0aa2.png" xmlns="">0SMcRvNtuokq9Cv6A5E6qwQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FlRVenLrdUi2kfa0JbvoeA" Reference="uKr98G-8H0W1KiGgixwOQA/ncoonF2J8k-Wn2hYHxk6Vg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2" CVScreenId="05184dda-7e6d-4c1b-bdb8-f2ae729f81b0" CvTextArea="87, 510, 112, 19" CvTextArgument="My Merchants" CvType="Text" DesignTimeRectangle="89, 508, 111, 24" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='My Merchants' parentid='sidebar' tag='SPAN' type='' class='menu-title' check:innerText='My Merchants' /&gt;" Guid="cbe7f16d-4b45-40f6-bed7-e776628e240f" ScopeSelectorArgument="[brswDashboard.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="948efd9440a5dab0e938ea099dc29242.png" xmlns="">0s6HMzoFkCEijbi8Pq04fJA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

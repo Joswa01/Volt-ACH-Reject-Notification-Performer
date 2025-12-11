@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="T0QQOUH8GkWcB9pfOFobEQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/myleads" CVScreenId="77bbe3ed-3c99-4435-8da4-f8b38fc31a06" CvElementArea="1650, 246, 118, 43" CvTextArea="1699, 259, 47, 16" CvTextArgument="Table" CvType="Button" DesignTimeRectangle="1652, 248, 115, 40" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="&lt;webctrl type='' parentid='layout-container' tag='DIV' class='type-view-switcher-item table-view' aaname='' check:innerText='Table' /&gt;" Guid="784fd72c-4392-4340-905e-9cd74fbf724b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='My Leads' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1f63479a5f788a691d5ba6392da2275e.png" xmlns="">08mZfiTW8k0-_3a-BHjgjXQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

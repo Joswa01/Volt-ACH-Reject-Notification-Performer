@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Login Logo",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "xoBrowJd0ka8VUmILMR3rw",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/xoBrowJd0ka8VUmILMR3rw",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/86OlIKtTSkajFEo0VQYoTA",
+  "Created": "2025-11-17T06:59:58.5451415Z",
+  "Updated": "2025-11-17T06:59:58.5451415Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

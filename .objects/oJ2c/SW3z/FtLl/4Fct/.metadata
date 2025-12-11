@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Ticket",
+  "Description": "Ticket Option",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "4FctCJ6UYU2Hu4rlZm2BPQ",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/4FctCJ6UYU2Hu4rlZm2BPQ",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/FtLl7DTZUEacS4Rw3O66pA",
+  "Created": "2025-11-18T13:27:20.491607Z",
+  "Updated": "2025-11-18T13:28:03.2634614Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

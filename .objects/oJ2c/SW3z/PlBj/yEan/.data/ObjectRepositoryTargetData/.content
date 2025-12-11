@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="q5sRME-Qc0aXlmy4iCfWJA" Reference="uKr98G-8H0W1KiGgixwOQA/yEanT-y7jUCNi_hQbuHLkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="503, 827, 314, 16" CvTextArgument="Enter your description or copy and paste an image" CvType="Text" DesignTimeRectangle="502, 823, 729, 82" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TEXTAREA' class='input' placeholder='Enter your description or copy and paste an image' aaname='' /&gt;" Guid="b9633acf-9d02-46c0-a2e9-1d3f3635a6cb" IsResponsive="True" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 822, 77, 16" CvTextArgument="Description:" CvType="Text" DesignTimeRectangle="356, 820, 76, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Description:' check:innerText='Description:' /&gt;" Guid="7175ae31-baa5-4d00-afe1-364db8ca2b34" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8501000b47666487522b55f558cd5f0b.png" xmlns="">0tv8LxBfl502UxaAs6IoCgQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,401 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="DataEntry" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Transactionitem" Type="InArgument(ui:QueueItem)" />
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+    <x:Property Name="out_BrowserElement" Type="OutArgument(ui:UiElement)" />
+    <x:Property Name="out_MerchantName" Type="OutArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>DataEntry_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="DataEntry" sap:VirtualizedContainerService.HintSize="1280.0000000000002,5454.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message : Search Merchant Start" sap:VirtualizedContainerService.HintSize="672,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Trace" Message="[&quot;[SearchMerchant]-[Process started]-[Success]&quot;]" />
+    <TryCatch DisplayName="Try Catch : Search Merchant Page Hander" sap:VirtualizedContainerService.HintSize="672,5091.2" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+      <TryCatch.Variables>
+        <Variable x:TypeArguments="x:String" Name="strFileName" />
+        <Variable x:TypeArguments="ui:UiElement" Name="brswMyMerchant" />
+      </TryCatch.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <TryCatch.Try>
+        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="MyMerchants" sap:VirtualizedContainerService.HintSize="635.2,4828" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" OpenMode="Never" OutUiElement="[brswMyMerchant]" ScopeGuid="d8e492a3-3b57-49ad-ad9e-f111f7b9c29b" Version="V2">
+          <uix:NApplicationCard.Body>
+            <ActivityAction x:TypeArguments="x:Object">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+              </ActivityAction.Argument>
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="601.6,4611.2" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                <Sequence.Variables>
+                  <Variable x:TypeArguments="x:String" Name="strMerchantNumber" />
+                  <Variable x:TypeArguments="x:Boolean" Name="boolMerchantId" />
+                  <Variable x:TypeArguments="x:Int32" Name="intDelayBetweenKeys">
+                    <Variable.Default>
+                      <Literal x:TypeArguments="x:Int32" Value="1" />
+                    </Variable.Default>
+                  </Variable>
+                  <Variable x:TypeArguments="x:Boolean" Name="boolNoRecords" />
+                </Sequence.Variables>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:Activate DelayBefore="{x:Null}" DelayMS="{x:Null}" ContinueOnError="True" DisplayName="Activate Window" sap:VirtualizedContainerService.HintSize="568,56.8" sap2010:WorkflowViewState.IdRef="Activate_1">
+                  <ui:Activate.Target>
+                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="7f701e4e-370f-4346-bbb1-111a1ea035d6">
+                      <ui:Target.TimeoutMS>
+                        <InArgument x:TypeArguments="x:Int32" />
+                      </ui:Target.TimeoutMS>
+                      <ui:Target.WaitForReady>
+                        <InArgument x:TypeArguments="ui:WaitForReady" />
+                      </ui:Target.WaitForReady>
+                    </ui:Target>
+                  </ui:Activate.Target>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:Activate>
+                <ui:ShowWindow Window="{x:Null}" DisplayName="Show Front Window" sap:VirtualizedContainerService.HintSize="568,56.8" sap2010:WorkflowViewState.IdRef="ShowWindow_1" />
+                <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Refresh Browser" sap:VirtualizedContainerService.HintSize="568,246.4" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" Shortcuts="[d(hk)][d(ctrl)]r[u(ctrl)][u(hk)]" Version="V4">
+                  <uix:NKeyboardShortcuts.VerifyOptions>
+                    <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                      <uix:VerifyExecutionOptions.Retry>
+                        <InArgument x:TypeArguments="x:Boolean" />
+                      </uix:VerifyExecutionOptions.Retry>
+                      <uix:VerifyExecutionOptions.Timeout>
+                        <InArgument x:TypeArguments="x:Double" />
+                      </uix:VerifyExecutionOptions.Timeout>
+                    </uix:VerifyExecutionOptions>
+                  </uix:NKeyboardShortcuts.VerifyOptions>
+                </uix:NKeyboardShortcuts>
+                <ui:LogMessage DisplayName="Log Message : Browser Refersh" sap:VirtualizedContainerService.HintSize="568,176" sap2010:WorkflowViewState.IdRef="LogMessage_15" Level="Trace" Message="[&quot;[SearchMerchant]-[Browser Refreshed]=[Success]&quot;]" />
+                <Assign DisplayName="Assign : Merchant Number" sap:VirtualizedContainerService.HintSize="568,114.4" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:String">[strMerchantNumber]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:String">[in_Transactionitem.SpecificContent("Merchant Number").ToString]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <ui:LogMessage DisplayName="Log Message : Merchant Number" sap:VirtualizedContainerService.HintSize="568,176" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Trace" Message="[&quot;[SearchMerchant]-[Merchant Number: &quot;+strMerchantNumber+&quot;]=[Success]&quot;]" />
+                <uix:NTypeInto ActivateBefore="True" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBetweenKeys="[intDelayBetweenKeys]" DisplayName="Type Merchant Number" EmptyFieldMode="MultiLine" sap:VirtualizedContainerService.HintSize="568,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="DebuggerApi" ScopeIdentifier="d8e492a3-3b57-49ad-ad9e-f111f7b9c29b" Text="[strMerchantNumber]" Version="V4">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/merchant" CVScreenId="b87bcc2c-12bc-4e99-9ea5-c32b916b916d" ContentHash="y1obMKgzK0meD52ZRFbjwA" CvElementArea="457, 143, 887, 42" CvType="InputBox" DesignTimeRectangle="498, 145, 846, 40" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='rc_select_0' tag='INPUT' type='search' class='global-search-select-selection-search-input' aaname='' /&gt;" Guid="6bb036dd-0b51-4226-8740-d0aca5b1a61e" InformativeScreenshot="096d083eb56ed919bd9df140763c8c16.png" IsResponsive="True" Reference="uKr98G-8H0W1KiGgixwOQA/21BFEETMfkmFM3sUO8HCwQ" ScopeSelectorArgument="[brswMyMerchant.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="b87bcc2c-12bc-4e99-9ea5-c32b916b916d" CvElementArea="457, 143, 887, 42" CvType="InputBox" DesignTimeRectangle="502, 156, 43, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='global-search-select-selection-placeholder' tag='SPAN' type='' aaname='Search' check:innerText='Search' /&gt;" Guid="ff6c63e6-1e31-43f9-bfd1-0b345cb645ea" SearchSteps="FuzzySelector, CV" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                  <uix:NTypeInto.VerifyOptions>
+                    <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <InArgument x:TypeArguments="x:Boolean" />
+                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                        <InArgument x:TypeArguments="x:Double" />
+                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    </uix:VerifyExecutionTypeIntoOptions>
+                  </uix:NTypeInto.VerifyOptions>
+                </uix:NTypeInto>
+                <ui:LogMessage DisplayName="Log Message : Serach Merchant Number" sap:VirtualizedContainerService.HintSize="568,176" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Trace" Message="[&quot;[SearchMerchant]-[Typed Merchant Number: &quot;+strMerchantNumber+&quot;]=[Success]&quot;]" />
+                <ui:UiElementExists DisplayName="Element Exists : Check No Records" Exists="[boolNoRecords]" sap:VirtualizedContainerService.HintSize="568,139.2" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
+                  <ui:UiElementExists.Target>
+                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="11d9f314-ac9f-4fed-a80f-278c365205ca" InformativeScreenshot="2337643c3af090162f280e03050ff2c3" Selector="&lt;webctrl aria-role='listbox' tag='DIV' visibleinnertext='No results match your search' /&gt;" WaitForReady="COMPLETE">
+                      <ui:Target.TimeoutMS>
+                        <InArgument x:TypeArguments="x:Int32" />
+                      </ui:Target.TimeoutMS>
+                    </ui:Target>
+                  </ui:UiElementExists.Target>
+                </ui:UiElementExists>
+                <If Condition="[boolNoRecords]" DisplayName="If Merchant ID Not Found in the CRM" sap:VirtualizedContainerService.HintSize="568,3121.6" sap2010:WorkflowViewState.IdRef="If_2">
+                  <If.Then>
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="467.2,639.2" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Assign DisplayName="Assign : Screenshot File Name Exceptions" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_4">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:String">[strFileName]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:String">[in_Config("Screenshot_Name_Failed").ToString.Replace("&lt;ProcessName&gt;","Naviagate_My_Merchant").Replace("&lt;Date&gt;",DateTime.UtcNow.ToString("dd_MM_yyyy_hhmmss"))]</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="TakeScreenshot - Exception 002 - Merchant Not Found In CRM" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_10" UnSafe="False" WorkflowFileName="Framework\TakeScreenshot.xaml">
+                        <ui:InvokeWorkflowFile.Arguments>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_Folder">[in_TransactionItem.SpecificContent("Exception Screenshot Folder").ToString]</InArgument>
+                          <InOutArgument x:TypeArguments="x:String" x:Key="io_FilePath">[strFileName]</InOutArgument>
+                        </ui:InvokeWorkflowFile.Arguments>
+                      </ui:InvokeWorkflowFile>
+                      <ui:LogMessage DisplayName="Log Message :  Merchant Not Found in CRM" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_16" Level="Error" Message="[&quot;[SearchMerchant]-[Merchant Not Found]=[Error]&quot;]" />
+                      <Throw DisplayName="Throw Business Rule Exception : 02" Exception="[New BusinessRuleException(&quot;Merchant not found while searching the Volt CRM&quot;)]" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Throw_2" />
+                    </Sequence>
+                  </If.Then>
+                  <If.Else>
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="534.4,2320.8" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="ElementExists -  Merchant ID" sap:VirtualizedContainerService.HintSize="500.8,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="Framework\ElementExists.xaml">
+                        <ui:InvokeWorkflowFile.Arguments>
+                          <InOutArgument x:TypeArguments="x:Boolean" x:Key="io_boolElementFound">[boolMerchantId]</InOutArgument>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_strSelector">["&lt;html app='chrome.exe' title='My Merchants' /&gt;&lt;webctrl aaname='"+in_Transactionitem.SpecificContent("Merchant Number").ToString+"' tag='SPAN' /&gt;"]</InArgument>
+                          <InArgument x:TypeArguments="x:Int32" x:Key="in_intTimeout">2000</InArgument>
+                        </ui:InvokeWorkflowFile.Arguments>
+                      </ui:InvokeWorkflowFile>
+                      <If Condition="[boolMerchantId]" DisplayName="If Merchant Id Found in the Crm" sap:VirtualizedContainerService.HintSize="500.8,2084.8" sap2010:WorkflowViewState.IdRef="If_1">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="467.2,1284" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign DisplayName="Assign : Screenshot File Name Merchant Info" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_3">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[strFileName]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">[in_Config("Screenshot_Name_Success").ToString.Replace("&lt;ProcessName&gt;","Naviagte_My_Merchant").Replace("&lt;Date&gt;",DateTime.UtcNow.ToString("dd_MM_yyyy_hhmmss"))]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="TakeScreenshot - Merchant_Info" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_9" UnSafe="False" WorkflowFileName="Framework\TakeScreenshot.xaml">
+                              <ui:InvokeWorkflowFile.Arguments>
+                                <InArgument x:TypeArguments="x:String" x:Key="in_Folder">[in_TransactionItem.SpecificContent("Success Screenshot Folder").ToString]</InArgument>
+                                <InOutArgument x:TypeArguments="x:String" x:Key="io_FilePath">[strFileName]</InOutArgument>
+                              </ui:InvokeWorkflowFile.Arguments>
+                            </ui:InvokeWorkflowFile>
+                            <ui:LogMessage DisplayName="Log Message : Merchant Number Exists" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Trace" Message="[&quot;[SearchMerchant]-[Merchant Number: &quot;+strMerchantNumber+&quot; is Found in the CRM]=[Success]&quot;]" />
+                            <uix:NGetText DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Get Text 'merchants Name'" sap:VirtualizedContainerService.HintSize="433.6,189.6" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="d8e492a3-3b57-49ad-ad9e-f111f7b9c29b" TextString="[out_MerchantName]" Version="V4">
+                              <uix:NGetText.Target>
+                                <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/merchant" CVScreenId="4a36abba-1010-421f-8bad-d3a2b23bbae7" ContentHash="VURnQbSx0UuDbNOTWs0F1Q" CvTextArea="496, 236, 192, 13" CvType="AnyWordGroup" DesignTimeRectangle="498, 234, 250, 19" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='navbar' tag='DIV' type='' class='option-label dba my-1 mr-2' /&gt;" Guid="0af885fc-eb04-41a1-ba32-7de6dab8bf65" InformativeScreenshot="d2cbed6fb21a5d494e13f05dee643873.png" Reference="uKr98G-8H0W1KiGgixwOQA/zVUgQOjl70CoOc1s48tT3g" ScopeSelectorArgument="[brswMyMerchant.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                                  <uix:TargetAnchorable.Anchors>
+                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                      <uix:Target CVScreenId="4a36abba-1010-421f-8bad-d3a2b23bbae7" CvTextArea="481, 196, 91, 16" CvTextArgument="Merchants (1)" CvType="Text" DesignTimeRectangle="482, 194, 90, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='option-header' parentid='navbar' tag='DIV' type='' aaname=' merchants (1)' check:innerText='Merchants (1)' /&gt;" Guid="1aaf4f67-88c7-445a-b80b-9c98f7ae6814" SearchSteps="FuzzySelector, CV" />
+                                    </scg:List>
+                                  </uix:TargetAnchorable.Anchors>
+                                </uix:TargetAnchorable>
+                              </uix:NGetText.Target>
+                            </uix:NGetText>
+                            <ui:LogMessage DisplayName="Log Message : Get  Merchant Name " sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Trace" Message="[&quot;[SearchMerchant]-[Merchant Name : &quot;+out_MerchantName+&quot;]=[Success]&quot;]" />
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Click 'Click Merchant'" sap:VirtualizedContainerService.HintSize="433.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_8" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d8e492a3-3b57-49ad-ad9e-f111f7b9c29b" Version="V4">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/merchant" CVScreenId="1aa00cac-4029-49eb-a24c-b4e489989400" ContentHash="mk0j83pmWEuJkwXBCzWHQw" CvElementArea="941, 285, 131, 35" CvTextArea="954, 294, 106, 13" CvType="Button" DesignTimeRectangle="944, 287, 127, 32" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl aaname='MID' parentid='navbar' tag='DIV' type='' class='badge bordered' check:innerText='MID{0}' /&gt;&quot;, strMerchantNumber)]" Guid="c7fd328e-4202-4aab-a636-8d329fcb52d3" InformativeScreenshot="2cc44e508d38ea5788ede8ec0b639757.png" Reference="uKr98G-8H0W1KiGgixwOQA/pyNIySHhNkW4bnLGfIej7A" ScopeSelectorArgument="[brswMyMerchant.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                                  <uix:TargetAnchorable.Anchors>
+                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                      <uix:Target CVScreenId="1aa00cac-4029-49eb-a24c-b4e489989400" CvTextArea="600, 244, 113, 20" CvTextArgument="Merchants (1)" CvType="Text" DesignTimeRectangle="601, 241, 113, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='option-header' parentid='navbar' tag='DIV' type='' aaname=' merchants (1)' check:innerText='Merchants (1)' /&gt;" Guid="c5cf0ce6-496b-4265-8a87-369696848da4" SearchSteps="FuzzySelector, CV" />
+                                    </scg:List>
+                                  </uix:TargetAnchorable.Anchors>
+                                </uix:TargetAnchorable>
+                              </uix:NClick.Target>
+                              <uix:NClick.VerifyOptions>
+                                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                  <uix:VerifyExecutionOptions.Retry>
+                                    <InArgument x:TypeArguments="x:Boolean" />
+                                  </uix:VerifyExecutionOptions.Retry>
+                                  <uix:VerifyExecutionOptions.Timeout>
+                                    <InArgument x:TypeArguments="x:Double" />
+                                  </uix:VerifyExecutionOptions.Timeout>
+                                </uix:VerifyExecutionOptions>
+                              </uix:NClick.VerifyOptions>
+                            </uix:NClick>
+                            <ui:LogMessage DisplayName="Log Message : Clicked on Merchant" sap:VirtualizedContainerService.HintSize="433.6,167.2" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Trace" Message="[&quot;[SearchMerchant]-[Clicked on the merchant]=[Success]&quot;]" />
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="467.2,639.2" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign DisplayName="Assign : Screenshot File Name Exception" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_2">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[strFileName]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">[in_Config("Screenshot_Name_Failed").ToString.Replace("&lt;ProcessName&gt;","Naviagate_My_Merchant").Replace("&lt;Date&gt;",DateTime.UtcNow.ToString("dd_MM_yyyy_hhmmss"))]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="TakeScreenshot - Exception 002 - Merchant Not Found" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_8" UnSafe="False" WorkflowFileName="Framework\TakeScreenshot.xaml">
+                              <ui:InvokeWorkflowFile.Arguments>
+                                <InArgument x:TypeArguments="x:String" x:Key="in_Folder">[in_TransactionItem.SpecificContent("Exception Screenshot Folder").ToString]</InArgument>
+                                <InOutArgument x:TypeArguments="x:String" x:Key="io_FilePath">[strFileName]</InOutArgument>
+                              </ui:InvokeWorkflowFile.Arguments>
+                            </ui:InvokeWorkflowFile>
+                            <ui:LogMessage DisplayName="Log Message :  Merchant Not Found" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_14" Level="Error" Message="[&quot;[SearchMerchant]-[Merchant Not Found]=[Error]&quot;]" />
+                            <Throw DisplayName="Throw Business Rule Exception : 01" Exception="[New BusinessRuleException(&quot;Merchant not found while searching the Volt CRM&quot;)]" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                    </Sequence>
+                  </If.Else>
+                </If>
+              </Sequence>
+            </ActivityAction>
+          </uix:NApplicationCard.Body>
+          <uix:NApplicationCard.TargetApp>
+            <uix:TargetApp Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="QUsdZRpa80S5WaNJHMRsUg" IconBase64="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" InformativeScreenshot="2d85cadd5975ffbda08f606b964511bb.jpg" Reference="uKr98G-8H0W1KiGgixwOQA/FtLl7DTZUEacS4Rw3O66pA" Selector="&lt;html app='chrome.exe' title='My Merchants' /&gt;" Title="My Merchants" Url="https://www.voltmscrm.com/v2/merchant" Version="V1" />
+          </uix:NApplicationCard.TargetApp>
+        </uix:NApplicationCard>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="638.4,23.2" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Catch Body 002" sap:VirtualizedContainerService.HintSize="416,282.4" sap2010:WorkflowViewState.IdRef="Sequence_7">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log Message : Exception" sap:VirtualizedContainerService.HintSize="382.4,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Error" Message="[&quot;Exception Occured at: &quot;+exception.Message]" />
+              <Rethrow DisplayName="Rethrow Same Exception 002" sap:VirtualizedContainerService.HintSize="382.4,48" sap2010:WorkflowViewState.IdRef="Rethrow_2" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+    <ui:LogMessage DisplayName="Log Message : Search Merchant End" sap:VirtualizedContainerService.HintSize="672,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Trace" Message="[&quot;[SearchMerchant]-[Process ended]-[Success]&quot;]" />
+  </Sequence>
+</Activity>

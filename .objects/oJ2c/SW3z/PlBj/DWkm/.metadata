@@ -1,0 +1,13 @@
+﻿{
+  "Name": "For Each UI Element",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "DWkma0p5zUe6ZrkmsJxuKw",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/DWkma0p5zUe6ZrkmsJxuKw",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/PlBj3z97yUu4GfLGUmqB2Q",
+  "Created": "2025-12-03T14:19:01.6963872Z",
+  "Updated": "2025-12-03T14:19:01.6963872Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

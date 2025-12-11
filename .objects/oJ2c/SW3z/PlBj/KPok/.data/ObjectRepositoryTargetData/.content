@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="FXorXOiu_UmtPD4dJloxdw" Reference="uKr98G-8H0W1KiGgixwOQA/KPokfpyExkmrj_rzm6Z0SA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvElementArea="490, 511, 624, 33" CvType="InputBox" DesignTimeRectangle="521, 512, 584, 32" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='INPUT' class='input' aaname='' /&gt;" Guid="0370a527-f873-4306-b6a8-169ca7db14eb" IsResponsive="True" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 521, 65, 13" CvTextArgument="Due Date:" CvType="Text" DesignTimeRectangle="356, 519, 64, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Due Date:' check:innerText='Due Date:' /&gt;" Guid="b08062c2-ec4e-43ea-8799-4d0c1ba80c84" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="dae360fe0775646891cb0375b8243ee3.png" xmlns="">0vb7M8mNr3ECA3t7fWfOkzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

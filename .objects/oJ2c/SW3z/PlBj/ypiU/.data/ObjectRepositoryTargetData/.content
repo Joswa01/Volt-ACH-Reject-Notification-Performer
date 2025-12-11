@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GP1eUNayVEu9hht7liJhvA" Reference="uKr98G-8H0W1KiGgixwOQA/ypiUedETokeICiGqaLVUww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="bb97eb82-c3a8-4ab5-b7da-e9cd1de67fce" CvElementArea="1747, 186, 144, 35" CvType="Button" DesignTimeRectangle="1748, 188, 142, 32" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Create Ticket' tag='BUTTON' type='button' class='button-component icons-with-text  size-small mode-dark-green contained ' aaname='Create Ticket' check:innerText='Create Ticket' /&gt;" Guid="4bb16d35-17a3-4eee-bc49-89f2828116a8" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="bb97eb82-c3a8-4ab5-b7da-e9cd1de67fce" CvElementArea="1747, 186, 144, 35" CvTextArea="1786, 197, 90, 13" CvTextArgument="Create Ticket" CvType="Button" DesignTimeRectangle="1788, 194, 86, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='layout-container' tag='P' type='' class='button-text' aaname='Create Ticket' check:innerText='Create Ticket' /&gt;" Guid="4b3044c6-a9a5-4baf-bac7-c3f83edcd6e5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0f6ad7bc07f8c75dbf273ecf2c5d3369.png" xmlns="">0h0LSypT0kEq4OUTjPQIuPA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

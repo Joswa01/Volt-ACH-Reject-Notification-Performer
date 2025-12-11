@@ -1,0 +1,159 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Close" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Close_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Close" sap:VirtualizedContainerService.HintSize="1836.0000000000002,774.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message : Close App Start" sap:VirtualizedContainerService.HintSize="433.6,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Trace" Message="[&quot;[Close]-[Closing chrome application-Start]-[Success]&quot;]" />
+    <TryCatch DisplayName="Try Catch : Close" sap:VirtualizedContainerService.HintSize="433.6,411.2" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <TryCatch.Try>
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="416,24.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence.Variables>
+            <Variable x:TypeArguments="ui:UiElement" Name="eleBrowser" />
+          </Sequence.Variables>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome CRM POC – Merchant Dashboard" sap:VirtualizedContainerService.HintSize="433.6,313.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OutUiElement="[eleBrowser]" ScopeGuid="de6d0052-68d8-4cbe-854a-ba0bb89b854b" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <ui:CloseTab Browser="[eleBrowser]" DisplayName="Close Current Tab" sap:VirtualizedContainerService.HintSize="200,24.8" sap2010:WorkflowViewState.IdRef="CloseTab_1" />
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="1912, -8, 1936, 1048" BrowserType="Chrome" ContentHash="hKGEkerD40yZ_l4FR_A-1Q" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAABAeSURBVGhDvZcJVFRXtoYLRUVlnmeqGIuCgqKQSaCYZxVi1GfsJ5CYqFnPaEdjJ1EBjXHoODAqDkyOeS9RcUi6k5ZBRdLRgMTOoB0HsFXstJECku6oVZ791t53oKpi7CQr7521/rX32efce7997j7nVkkkv0KzMh9tO9vVvnhtoFd5o9KvuWtyWO/VRJX269RJ8HVqFFzVRGg/iQvtbVYHta8N8CrPcrIt8LQYKzUbNcpmnKVdobWr7Kidl/yyvTR0GGXnJb9k7SprHmdpNxfnmD7vV2kIvcDLZUmzKrBdAOWsgZ8i9Dn9PSWS9FliJCwJUzE337BHlu5BMM5JBuNd/MHKQ05Cf5yjDHDMQar8fqKDe4XZaHMXU4Zf1BB8udS97Epi+MDXKZGMwJLVxhbBUzhrGEO9Ha1iUn+VCKpMyIWixSWwpqIJKhqPQkVjM6wpb4LiJaUQnpgH4138aK6DTDk0ZoJ1vinPz2rLpW5lV8TSEFZ0BI5iSWomrPSdJDW7kxRB/dtJalgVHg5OfiqwcPIFeXQavFGxB06evwo914fgwrVBOHf5Lgn9nuuDNIaJBUWlgYWzLzj6hjMLG6dVEonEzJTtiQ3rtXVSSA+uJgkBTawASjY5Eu4kq3nhnEjYOUmFADDOyReyZj4PJ858Dt1XtfBexxdQsqkOZsxbCunTnyXNfH4ZlG6ph/fPfgndVwfg+OnPIP3pZ+laXICxlnbPmjL+aJvl4lj0VUK4VgRMVhPQCKghLK8kNfSjNBGsX6NizdEqcPFTEUDO7PnQfuEGdH7eD29U7oGAyBQqJTMbT5BMdCGNsvGkmDw6HTZsPwidn9+Btu5eyJjxnPAmHppbWGaYsv6gveLjWibACmDC6iIcZ1WcTeLGCV6jYv1JEbxVwwxFOG3IkLgsWlWE/21ZOcFYewbTmDI+B2bOWwaznl9GvqV7oLhPlr1RSUmcOPMZlRNtdmefo6a8Rm2Zt2uZ4eoKMNzK8r4mgvq3E3lg9DURJBrTRMDFeBU4yMJhgqs/rK85AF1XBmBdzQHanFhSE90CqXy4vTBS+zPnLQVLt0Cag0ls2HaQygn3BF7rIAtjZqPN3Uy5qc1ycSjqJyiDcuD7HCgPyFsOWoWJcH5COBNseQQHqU6eBi1d16nmcRVx5a3cgyA6fTqcuXgTPvjzX2HRyk3w0spN5J++eBOi0qfTalt7ymnT49vD5MIScumtWVg5LDRlpw17KU45QICJKoYQCGq4qhy0igfl7C3BpyRUcCuRU5Y8nI11lMG8pWtodUs319Mp5BIQCWMdpfDy6grovqaFZxa+CmY2HrQX5ix8FS5c08JvS7fSHJyL5Va2pYFOqKKXVgHe08bN9wNTfsm5GEWv0SoiEPo8kKElPz6MCbCiElDhZKV+XAmsq95Pp86M516mD5dzQCRt6hUbd0DXlXuQkDubYFEJec9Q7PWNO2guJoAfNiwrTGB1eSNYuPiBvTR00Ah+qZdLmbiKJuDGgAhnIEzCJHaTt66yMCqX6r0n4ONL/4DUgiKwcPYDZ381QeGmxTeAHzEsLVRl0zF6AwiMc3AuXpP6VBGcu/wPqGhoBiuPIEzgvgg/1nGCdNPLySOrGR/GbsaHcQmIQCM+jpEVNFnJbmXHw1B9Ldy/8Ano+m8DNregSKrjqj3H+AQKCQbPczufUNqkVU3H4NPeYToqUT29Q/RFdpCF0Rz6+GECBYVcAo1cAnY+ISNvQLpQ3aRpKoALuVHi6hkD8sDxYbwEPxzuzMgm6Mc1VUI2lRCe+biqM57jVhXBhSTcgibBwt+th5p975HmL38TXAMjxQTpA2hQQsJJZOsZdJlbfYcJUvXB6RB5cDq8+GamCPa3yUoTaE5/ExQXyrQVv4dHw8NG0P1aBu99+gB2t98HzdMv0YYrXlwKF64PQtnWBtqQLgFqejO4Dya4BtCp4qmIBU9FDPkYwzEsP5yL16ze2sht4sUltFfwVywlYK/xLlYdyGcRBwpAfeAp+MPMGB5QychOFqQkaPRvxIWywbrtRuAneh7AwqbvIKpsEKJXD5ENnLWLzvNwTR4dgX/ovATymHQ6cYJjMuDZJWVQ3tAMh1suwB8/ukw63NINW+uPQOGilfSlNrP2oK8yXkvHaGKe8TEqX5fSo9qfzxAeEyl8K5uD5aFvxCK0Em4IilPCQMVGgxV/BAsaOfBJqwchavUgTEK/bBDClnwqfozerN5HH7L12w7C/FfehJZPrsFfbnwHZz/rh0Mnu6D+UCs0HGqjZPDLi2MffvwVJbmuBk+xAVhbtY/uhfccZT5GSuUTvm8aC9+fzyL2F4BqfwGgrVkQz27EhrAbcaEEjH4f379VkMmEskH4qeXDIjAqsnRE2PeMn0crFhybSR+j9gt90PGX2/Dun7rg+WVvQGRKPrjLo8FeqqSN6xEcAzEZT8OLr26gxHBuW3cfXauIzaB7zZkRBrYTR9lKrCNd8lX78sFU8fXT4AuNkvXFIDgmEQpo+2IU7Nv3joqrP7/hW4gs1RpoECLLBkFtEFMu7gGngCiq46xZL9BJ09p1HbYfeB/81clUTmMcfGhlUWPsfUBi7Q7S8ASo2nOc5mLSubMX0L7wCAqHGycUUJhjUyxxnxNSHr53GnDKJ4sJhO2dyja+lChC98aEQG9sCNx6KlOEP97zgEAfLy4JQQFz9hv9nMafFOf/epdqev22AzB7we8g7aliSMkvhP+Yv5zKDcsHj03cF3lzFtK1eI99G4JB95Ectix2rpD4vRbXHrZnGij3TGWGSSj3TGEYP5ehAoLndW/rBjGBvC1DEFGiHVGpgf8YyaZt4c90/EOTDmsr98KHH1+h4xV/ZuCfGfxW4IcNTxtc+Y21b0Po5Gzxv8D6pQrQdQYxXaccDm/wPCoJ3pzWG7ZnKjxOyqYp7Jl1aaw3KphdjwpmvdEK+L77PMFfvqMHVYmWhHCC/2QNQGDRcXAOmiz+VA5LyIHCRavoeMWv8fb979MvzxdeWQuTUgvEI1YWEg7vV8tB1xnAUPrOQLh2SNYrCW3KY2FNUwGlJE0hH+PoY+x4fgQlcD1aIZ75bV8+hPCSAU6reFsyQKCcNYwZxrUQ8vIl8ExYQOVg+qfexksBE90C6NuBv2JxzuzpodB3LAB0Z/2Z7ixn9Z3+cPePMq1E2TgFQhvzGNofU1pVNlyfJGfXIoOYUD61bd9D2KoBUQKsUewxPiXL+0EvtIEsfyvETVsIsen54BMaC15yJURPVsKsAiXbsDQYztQFAsLqzvoy/Vk/0J/1pz75nf4gCWnMZaGUhKHyILQhj/yQhlymaMhlFfNi4VqkXExge+u/jGAFKZ/QNx0TYngvoSHoCKwgX06dfjgOug4Z03f6ki8JrsnSKhpyWAgCN+QB+mhD6nOpj3FFfQ6Lrs2Gi/EK0PXfogcdvXAflCsHIHTlPbIIQtbQN7HC3FCTea1fPuTphwgKYXUdUqY7KwMUl4CMYmQ5n2IS/7eSexESFVyfw0Tw+lxRGEe9tiQe/tV1jp51W/uIgDhxcI+X6Zhp/x5c6tfTPdngnwlK3yElwBF5M4yNxL0Z6uo7Hr0Sz/9SNyvqckHBwyrqcoz84LpshqJ4XS50Hdolvu7iuiEIWXkPQlYO8PbnK3PzoHi/R9fWgK7DB/Qm0nV4g+6MF9N1oLzFfkuVS7vEdbainIPjYCkZvo+S785iwWSzGWp2eb74wObuB6BYcQ8UK3mt4KAo9m8kzGvuvi/eT38+juk6PJmeANF6IjTCUp+zvDq8YMsimwqJTZxHMUIS6O5sQFEyuwVxMU5c/1z/RfGhRbuHIXjFPVEIFbziGxHUcMx4zj0o2j0k3od9/a4AysuD6c64M856gp5i2PcEfQenaQkW+ZLR481tCW5XNgTtyqQk5ORnMbSGwhjOSXu7CIYffEcPvjXwCNLf0oJ8xTcELn+dsyP+PTGGc4RY+iYt3NI+onsM3/8O9OdjEJYDPe1GPlq9oSW58+NuTOoyWko/p72WRbXLd2XxoFkQtDOTUX+nEOPi1Odj6z6qFVcPkyjcPURwPxCfgKHm7h6ia4Q2+NUaHgrhXBnpjBvGDPquTH/GDVAY765z7BH/TtqmeS8J2ongnAJ3ZLCRfqZRnMZ2cLHqrn0iBLYjXfch9fcDEPj6NxD0+jeiFTR31yAcMah5bIcv1sNAO5aHCGwgF6Y/Y9jnpD/tCnOzLIrEBEZZmNv6l6doA3ZkMBQB8pBoA3nhGFrDGL4JLAHDdum2Hk5+8QCqTv4Tqlv+CUe6vjdacWzD97+FdZ218O7xYNCddsZVRmDedwE9+YKcQX/aGXSnnBgKx8TyEZr9FN8yASqwNhMCatNZYG0GkHZkgj/f99+eTklgP4AfT9r/G3b48odGgE9qH9/+FJL2/YYl1WkYwok65chIYt+JxMOD7pQDJgD1r1o1GsFjw7fguzl5QAAL2J4BZMlPN+ojtNjHMb6fvO8/Yd3ZWgK8Ofx3ERh9jFWd3wuRDQXctdvToe+kOwFxYI6YgLHfjr7RGMnbZZTx6gvNLs+3zJ+H9duexkRwsoK4vt82HKc3IvoY99/GCWOC5cYNY6ls+UE16E7ZM/1pBLNHUB7ajvdR9sa23Y6VFluUmXIbNa/XYnoECEECvP+2NF6G46Z9w5gwPw18a1IJHn11bTL0/ckV9DwUAbYjpD3oCRb7toxi7XagO2VH9urb1tdNeX/QzO0tpLJNGq1fTRoIwocaWoThbAoTwNBySqExQaZ9v5pUKH9HzhBIT2C27GG7DdORbPmYDUP7sM2aYqi7J6y10h8rHdNmFe1aLKtOYSjhoZzSwK86lVNNKvhWp8LIHG4M+2K8mptjeF3CzngeagSO8214YBvQidaK6dqsyebHjykw5Xxis8/xXY0Pf5xkVckipBivSvnBPEHSqmSG16DeOeLLgQmA7dbwkLccrCXTtVlhUpzarKCkcNxqU76f1GxzpGUEVpXCQ3AWJYBJK5OZbxUmlUISx/m+YFGz6ycRkKH07QhrHNO1TWQUb7OE0qIxT960/65NCHUs8N6YoJVWJosgssoU8KlMYtLKJIa+EJNVJlMchX28xrDf94E9wSGYsSaCrm0CQ/uwdTzTtY5nd49P0BZmmReb8vyiZm5nIfUsjeklwIokJq3gbWUyB1mRxHwqNEwYEyWOa9jSPaEcHIFOAIQkcC7G2dbxaOGTXRY9Uhezn7Zhf06zyfYpE8C8KzRMWpFEoN7l6HNW8H3KuTFU/LZY6PvADleZEw+qa7UQoXWt49jdY2O1JYXmv6zef2rDt+HwTFAjgiKkoby2JFICXuWJNOZdrqH47v+REqCu1QKhObWME/27x8YMlBSOLrOdaGZr+rz/s4aJWEa5Fru9EtmD4AS8VSOKi2lgck0swo8IwVvGMl3LWGjZOqZ90dOjl/y/gj+uYTK42W0LfMudXlS2u6+K7sUkPDcnsP9+1wPuHjPXfnXAvPfQGvPmzS+OLp+bZVb0a0H/L6xD5tAyhnA/AAAAAElFTkSuQmCC" InformativeScreenshot="1ca6274b563aac6bc6856a143f5e2e0b.jpg" Reference="uKr98G-8H0W1KiGgixwOQA/QZF_txoOsEyAPchrYCw5fQ" Selector="&lt;html app='chrome.exe' title='CRM POC – Merchant Dashboard' /&gt;" Title="CRM POC – Merchant Dashboard" Url="file:///D:/Project/Volt/Process/ACH_Reject_Notification_Performer/Data/Temp/CRM_POC.html" Version="V1" />
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+          <ui:LogMessage DisplayName="Log Message : Close App " sap:VirtualizedContainerService.HintSize="433.6,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Trace" Message="[&quot;[Close]-[Closed chrome application]-[Success]&quot;]" />
+        </Sequence>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="400,215.2" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="KillAllProcesses" sap:VirtualizedContainerService.HintSize="334.4,144" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Framework\KillAllProcesses.xaml">
+              <ui:InvokeWorkflowFile.Arguments>
+                <scg:Dictionary x:TypeArguments="x:String, Argument" />
+              </ui:InvokeWorkflowFile.Arguments>
+            </ui:InvokeWorkflowFile>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+    <ui:LogMessage DisplayName="Log Message : Close App End" sap:VirtualizedContainerService.HintSize="433.6,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Trace" Message="[&quot;[Close]-[Closing chrome application-End]-[Success]&quot;]" />
+  </Sequence>
+</Activity>

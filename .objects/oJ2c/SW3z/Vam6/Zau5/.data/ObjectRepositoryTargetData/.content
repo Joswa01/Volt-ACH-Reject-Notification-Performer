@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="o24UQyw6SkWoVH08l1LeMA" Reference="uKr98G-8H0W1KiGgixwOQA/Zau5KVvY5E6iWAv2iwoawg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/498980741884/details" CVScreenId="bbbf455d-4d6d-4112-9957-7b1a3b35d4a4" CvElementArea="1558, 302, 121, 61" CvTextArea="1569, 326, 98, 21" CvTextArgument="Tickets" CvType="Button" DesignTimeRectangle="1571, 323, 98, 27" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzyMatches="10000" FuzzySelectorArgument="&lt;webctrl parentid='layout-container' tag='SPAN' visibleinnertext='Tickets*' type='' class='tab-bar-item-component-legacy__text' /&gt;" Guid="9a5c28c3-bbed-4938-acc1-d7b4e8a54ff8" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='VOLT MERCHANT SOLUTIONS' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e8e8fbc31d9c3648619d3c6626e051e7.png" xmlns="">0MDAr_CW_KUe666kXPU-UGw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

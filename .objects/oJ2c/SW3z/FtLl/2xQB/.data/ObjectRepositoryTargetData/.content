@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ylBce4DCpkCu_-rdN19dkQ" Reference="uKr98G-8H0W1KiGgixwOQA/2xQBjCf_wU63dMkYMW36UA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080114101/details" CVScreenId="6ea7bf98-3b0c-4831-8339-b204acbf6499" CvElementArea="431, 302, 106, 58" CvTextArea="442, 326, 83, 21" CvTextArgument="Deposits" CvType="Button" DesignTimeRectangle="434, 305, 102, 60" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="&lt;webctrl aria-role='tab' type='' tag='DIV' class='tab-bar-item-component-legacy tab-bar-item-component-legacy--type_regular tab-bar-item-component-legacy--selected tab-bar-item-component-legacy--bar-type_legacy' aaname='' check:innerText='Deposits' /&gt;" Guid="8a60ffe0-70d3-4f9d-abfb-e7a0b36c1bde" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BOQUERON TIRE' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6ea7bf98-3b0c-4831-8339-b204acbf6499" CvTextArea="544, 326, 138, 17" CvTextArgument="Account Status" CvType="Text" DesignTimeRectangle="546, 323, 136, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Account Status' class='tab-bar-item-component-legacy__text' type='' parentid='layout-container' tag='SPAN' check:innerText='Account Status' /&gt;" Guid="e63cf240-845a-446c-8213-e62cbbf37f5e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="74db0e3739fce1c38b94c5f00ed386bd.png" xmlns="">0zuuzId-0uUyRNLD4-jlwXQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

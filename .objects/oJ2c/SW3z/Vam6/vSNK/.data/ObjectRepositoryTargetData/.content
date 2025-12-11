@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fiVwjVJzeUe3XqyvL-wSrA" Reference="uKr98G-8H0W1KiGgixwOQA/vSNKAq1m9kOHKjKjg5LBug" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080114994/details" CVScreenId="caf76943-4ac8-4c5a-963b-5364056e2bb4" CvElementArea="346, 243, 86, 46" CvTextArea="355, 262, 67, 17" CvTextArgument="Deposits" CvType="Button" DesignTimeRectangle="348, 245, 82, 48" DesignTimeScaleFactor="1" FuzzyAccuracy="0.91" FuzzySelectorArgument="&lt;webctrl aria-role='tab' type='' tag='DIV' class='tab-bar-item-component-legacy tab-bar-item-component-legacy--type_regular tab-bar-item-component-legacy--selected tab-bar-item-component-legacy--bar-type_legacy' aaname='' check:innerText='Deposits' /&gt;" Guid="454ea472-6e98-44e2-8040-e74746e91271" ScopeSelectorArgument="[brswElement.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="caf76943-4ac8-4c5a-963b-5364056e2bb4" CvTextArea="436, 262, 111, 14" CvTextArgument="Account Status" CvType="Text" DesignTimeRectangle="438, 259, 108, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Account Status' class='tab-bar-item-component-legacy__text' type='' parentid='layout-container' tag='SPAN' check:innerText='Account Status' /&gt;" Guid="b72b7525-ca3a-4421-b6f0-86b965f49e46" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a8fb3340c8e850726028acfe87e04b56.png" xmlns="">0IvhS2doX5U-qqkXdc50bhw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

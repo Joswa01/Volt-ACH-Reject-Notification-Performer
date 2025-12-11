@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="s6_JGycOJESkBsVHbeETWQ" Reference="uKr98G-8H0W1KiGgixwOQA/ksO51hrAU0i5Xirve1wJzw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2" CVScreenId="e2d84dd3-eed4-462f-bbd1-6316b60c474c" CvTextArea="71, 410, 90, 16" CvType="AnyWordGroup" DesignTimeRectangle="72, 408, 89, 19" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='sidebar' tag='SPAN' type='' class='menu-title' /&gt;" Guid="b3c2426e-e9e6-47fe-86ac-4816f8ebdcc7" ScopeSelectorArgument="[brswDashboard.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="e2d84dd3-eed4-462f-bbd1-6316b60c474c" CvElementArea="30, 405, 26, 24" CvType="Icon" DesignTimeRectangle="32, 405, 24, 24" FuzzySelectorArgument="&lt;webctrl type='' class='sidebar-menu-icon far fa-briefcase' parentid='sidebar' tag='I' aaname='' /&gt;" Guid="d3b2d958-5b10-4aed-a7da-83808b2d7975" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAEcSURBVEhL7ZVdC8FQGMd9/08j4oLVYk1hZULLS8SF3NG8XNjs0V/NxXMenLNGlItfrefl/1vnLApJktAnKfDCu/kLc+c7hecoon4wJafri6CHGb4noSUcTeZUrDWeghm+J6El9AYBlS2HVuuN0kMNPczwnoQojOML7cI9bXfhjbY/pJLl0GSxutdSUEMPM2kNu8jguaIQd4F74UdmCjKke1WEeMOq7VLd6VAwW2QCu8hAFs9/KGy2e8qwLtj9fmHJalLFdjOBXWMh/whMMRZKRzqeL5Vg1PhcpiOVhIfjiTr+6P6ThmfU+FxuQl1+Q1i1W8q/gi7Y1RZGUUyu11c+DlOQgSyerwhT9sfT7Q2zgF2e91L4Lv7C3Pm48AofFK3Cuuux0QAAAABJRU5ErkJggg==" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3f900fbb76f63fee4aca21c72ca50e1c.png" xmlns="">0U3tJq2DmX0Wa_8eUbNaTuA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4lH-n0AVtkSYC9jYL0lnmQ" Reference="uKr98G-8H0W1KiGgixwOQA/_xIO_gF6FEygld9ezVbITg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/helpdesk/ticket/52818" CVScreenId="024cffc4-e0e5-48cc-ba91-7c82a2801f28" CvTextArea="1362, 466, 382, 17" CvTextArgument="Enter your comment or copy and paste an image." CvType="Text" DesignTimeRectangle="1361, 460, 491, 103" DesignTimeScaleFactor="1.25" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TEXTAREA' type='' class='mentions__textarea' placeholder='Enter your comment or copy and paste an image.' aaname='' /&gt;" Guid="85dbae0d-efc7-473f-802a-679068f343c5" IsResponsive="True" ScopeSelectorArgument="[brswAddCommnet.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="024cffc4-e0e5-48cc-ba91-7c82a2801f28" CvElementArea="1347, 446, 514, 131" CvTextArea="1359, 437, 103, 13" CvTextArgument="Add Comment" CvType="InputBox" DesignTimeRectangle="1354, 440, 111, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Add Comment' parentid='layout-container' tag='SPAN' type='' class='' check:text='Add Comment' /&gt;" Guid="073e4909-df12-4211-8f78-b8a441be1a5a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f7e6aa80f7b719765acd34768fa3436d.png" xmlns="">0MutU_7LyGUCbyC0FD4UHRw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

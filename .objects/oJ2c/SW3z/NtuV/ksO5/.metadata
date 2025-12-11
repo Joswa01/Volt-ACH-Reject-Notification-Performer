@@ -1,0 +1,16 @@
+﻿{
+  "Name": "NavigateMyMerchantButton",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ksO51hrAU0i5Xirve1wJzw",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/ksO51hrAU0i5Xirve1wJzw",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/NtuVriSwVUmUxCVDutNqfw",
+  "Created": "2025-11-18T11:52:32.5347827Z",
+  "Updated": "2025-11-18T13:04:59.0048856Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

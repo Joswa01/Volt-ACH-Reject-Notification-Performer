@@ -1,0 +1,12 @@
+﻿{
+  "Name": "1.0.0",
+  "Type": "AppVersion",
+  "Id": "SW3z1yRbSEOBD-vdEOiG1Q",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/SW3z1yRbSEOBD-vdEOiG1Q",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/oJ2c12XIFEOIz2Fyx0UB9A",
+  "Created": "2025-11-17T06:57:34.9185749Z",
+  "Updated": "2025-11-17T06:57:34.9185749Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

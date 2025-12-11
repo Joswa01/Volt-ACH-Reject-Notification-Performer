@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Login",
+  "Description": "This is the volt merchant login screen",
+  "Type": "Screen",
+  "Id": "86OlIKtTSkajFEo0VQYoTA",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/86OlIKtTSkajFEo0VQYoTA",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/SW3z1yRbSEOBD-vdEOiG1Q",
+  "Created": "2025-11-17T06:58:41.9335089Z",
+  "Updated": "2025-11-17T06:58:52.0097183Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "MerchantScreen",
+  "Description": "Specific merchant",
+  "Type": "Screen",
+  "Id": "Vam6fyUPPUKih3RHEatpHQ",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/Vam6fyUPPUKih3RHEatpHQ",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/SW3z1yRbSEOBD-vdEOiG1Q",
+  "Created": "2025-12-02T04:53:23.4109649Z",
+  "Updated": "2025-12-02T04:55:11.8256873Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="k5FACdQoe0mULlNUgfHAqg" Reference="uKr98G-8H0W1KiGgixwOQA/ablTPpZUIU-J2LYR0NTvNw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2" CVScreenId="47387bfb-9bff-48aa-b99d-0998fad08c61" CvElementArea="28, 210, 31, 29" CvType="Icon" DesignTimeRectangle="29, 215, 30, 23" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="&lt;webctrl parentid='sidebar' tag='I' type='' class='far fa-bars' aaname='' /&gt;" Guid="0a4ac0b8-453a-436f-989f-2178c766dd64" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACIAAAAbCAYAAAAZMl2nAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAACuSURBVEhL7dTPCoJAEMdx3/9pulTQxUoqrKiVlK1Mhf5AFNEb7HifgRhq2UaYw+eyB3/fyxg550CCCD/8i4ZgH0OSpYHeaOLNJt+TDVbINN2Sj/1ivbNkgxVyuz/Anhpvnq832WCFhKQhWDdCUlNAP555kx8qssEKEXO+xbGGZGW8qc5XssEKCUlDsG6EZLaEQTwnZ/iN4XgBZXMhG6wQMecr5ocWkoZgGoKJCWkBS727aRCbk70AAAAASUVORK5CYII=" ScopeSelectorArgument="[brswDashboard.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="8305eca84dd68e3c76a1aa29d17d7bda.png" xmlns="">0DclcUgIrzkibct1MgeJ8_g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

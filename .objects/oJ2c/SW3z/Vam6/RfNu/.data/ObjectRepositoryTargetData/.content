@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u6vYrUfFhUyWu9D1XDoCuw" Reference="uKr98G-8H0W1KiGgixwOQA/RfNuCpWrLEu8G9CSi2AFOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080120561/details" CVScreenId="f88a3372-545c-4cfc-a8f8-f5e15dcd4788" CvElementArea="1710, 307, 164, 36" CvType="Button" DesignTimeRectangle="1712, 309, 160, 32" DesignTimeScaleFactor="1" ElementType="Button" FuzzyAccuracy="0.85" FuzzySelectorArgument="&lt;webctrl aria-label='Add New Ticket' tag='BUTTON' type='button' class='button-component icons-with-text  size-small mode-light-blue contained add-ticket-button' aaname='Add New Ticket' check:innerText='Add New Ticket' /&gt;" Guid="e13edb05-42fe-4239-ae97-4f7192eb1c52" ScopeSelectorArgument="[brswElement.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="f88a3372-545c-4cfc-a8f8-f5e15dcd4788" CvElementArea="1710, 307, 164, 36" CvTextArea="1751, 318, 106, 13" CvTextArgument="Add New Ticket" CvType="Button" DesignTimeRectangle="1752, 315, 104, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Add New Ticket' parentid='layout-container' tag='P' type='' class='button-text' check:innerText='Add New Ticket' /&gt;" Guid="0c62d4d6-13a5-41f6-8991-0ed873583380" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4080f3c65d21a8bff0b6e8e3f8ea5724.png" xmlns="">0OzKQDsIf4E-9q3NkqQdYpQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

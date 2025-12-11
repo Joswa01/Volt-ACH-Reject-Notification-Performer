@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Username",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ue4k4OSD_UGReGPOd7ZtJg",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/ue4k4OSD_UGReGPOd7ZtJg",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/86OlIKtTSkajFEo0VQYoTA",
+  "Created": "2025-11-17T06:59:58.6284818Z",
+  "Updated": "2025-11-17T06:59:58.6284818Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

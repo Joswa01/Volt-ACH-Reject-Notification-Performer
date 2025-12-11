@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Deposit",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "2xQBjCf_wU63dMkYMW36UA",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/2xQBjCf_wU63dMkYMW36UA",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/FtLl7DTZUEacS4Rw3O66pA",
+  "Created": "2025-11-28T12:37:01.0767017Z",
+  "Updated": "2025-11-28T12:37:01.0767017Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Normal",
+  "Type": "Element",
+  "Id": "rqSKVoRwLkCK6edwC_CCog",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/rqSKVoRwLkCK6edwC_CCog",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/PlBj3z97yUu4GfLGUmqB2Q",
+  "Created": "2025-12-03T05:17:00.9603336Z",
+  "Updated": "2025-12-03T05:17:00.9603336Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "SearchBar",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "21BFEETMfkmFM3sUO8HCwQ",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/21BFEETMfkmFM3sUO8HCwQ",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/FtLl7DTZUEacS4Rw3O66pA",
+  "Created": "2025-11-18T11:56:10.4511741Z",
+  "Updated": "2025-11-18T13:25:17.6381775Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

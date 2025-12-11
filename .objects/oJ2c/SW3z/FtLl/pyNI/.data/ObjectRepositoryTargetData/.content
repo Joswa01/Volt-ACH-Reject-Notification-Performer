@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mk0j83pmWEuJkwXBCzWHQw" Reference="uKr98G-8H0W1KiGgixwOQA/pyNIySHhNkW4bnLGfIej7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant" CVScreenId="1aa00cac-4029-49eb-a24c-b4e489989400" CvElementArea="941, 285, 131, 35" CvTextArea="954, 294, 106, 13" CvType="Button" DesignTimeRectangle="944, 287, 127, 32" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl aaname='MID' parentid='navbar' tag='DIV' type='' class='badge bordered' check:innerText='MID{0}' /&gt;&quot;, strMerchantNumber)]" Guid="c7fd328e-4202-4aab-a636-8d329fcb52d3" ScopeSelectorArgument="[brswMyMerchant.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="1aa00cac-4029-49eb-a24c-b4e489989400" CvTextArea="600, 244, 113, 20" CvTextArgument="Merchants (1)" CvType="Text" DesignTimeRectangle="601, 241, 113, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='option-header' parentid='navbar' tag='DIV' type='' aaname=' merchants (1)' check:innerText='Merchants (1)' /&gt;" Guid="c5cf0ce6-496b-4265-8a87-369696848da4" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2cc44e508d38ea5788ede8ec0b639757.png" xmlns="">0rD6G74RCn0m_hbes06jEng</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="strMerchantNumber" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="y1obMKgzK0meD52ZRFbjwA" Reference="uKr98G-8H0W1KiGgixwOQA/21BFEETMfkmFM3sUO8HCwQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant" CVScreenId="b87bcc2c-12bc-4e99-9ea5-c32b916b916d" CvElementArea="457, 143, 887, 42" CvType="InputBox" DesignTimeRectangle="498, 145, 846, 40" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='rc_select_0' tag='INPUT' type='search' class='global-search-select-selection-search-input' aaname='' /&gt;" Guid="6bb036dd-0b51-4226-8740-d0aca5b1a61e" IsResponsive="True" ScopeSelectorArgument="[brswMyMerchant.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="b87bcc2c-12bc-4e99-9ea5-c32b916b916d" CvElementArea="457, 143, 887, 42" CvType="InputBox" DesignTimeRectangle="502, 156, 43, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='global-search-select-selection-placeholder' tag='SPAN' type='' aaname='Search' check:innerText='Search' /&gt;" Guid="ff6c63e6-1e31-43f9-bfd1-0b345cb645ea" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="096d083eb56ed919bd9df140763c8c16.png" xmlns="">0bw2TqVU96k-UX4Bhykcemw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

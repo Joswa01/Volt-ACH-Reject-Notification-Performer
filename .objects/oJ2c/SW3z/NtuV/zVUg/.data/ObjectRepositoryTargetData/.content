@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VURnQbSx0UuDbNOTWs0F1Q" Reference="uKr98G-8H0W1KiGgixwOQA/zVUgQOjl70CoOc1s48tT3g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant" CVScreenId="4a36abba-1010-421f-8bad-d3a2b23bbae7" CvTextArea="496, 236, 192, 13" CvType="AnyWordGroup" DesignTimeRectangle="498, 234, 250, 19" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='navbar' tag='DIV' type='' class='option-label dba my-1 mr-2' /&gt;" Guid="0af885fc-eb04-41a1-ba32-7de6dab8bf65" ScopeSelectorArgument="[brswMyMerchant.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="4a36abba-1010-421f-8bad-d3a2b23bbae7" CvTextArea="481, 196, 91, 16" CvTextArgument="Merchants (1)" CvType="Text" DesignTimeRectangle="482, 194, 90, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='option-header' parentid='navbar' tag='DIV' type='' aaname=' merchants (1)' check:innerText='Merchants (1)' /&gt;" Guid="1aaf4f67-88c7-445a-b80b-9c98f7ae6814" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2cbed6fb21a5d494e13f05dee643873.png" xmlns="">0SCaDbC2R_0OAon13A22zsg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

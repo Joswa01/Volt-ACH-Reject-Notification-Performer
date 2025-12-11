@@ -1,0 +1,424 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="CreateTicket" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uasc="clr-namespace:UiPath.Activities.System.Collections;assembly=UiPath.System.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:uuam="clr-namespace:UiPath.UIAutomationNext.Activities.Models;assembly=UiPath.UIAutomationNext.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_strTicketType" Type="InArgument(x:String)" />
+    <x:Property Name="in_strDueDate" Type="InArgument(x:String)" />
+    <x:Property Name="in_strSubject" Type="InArgument(x:String)" />
+    <x:Property Name="in_strDescription" Type="InArgument(x:String)" />
+    <x:Property Name="out_strAgents" Type="OutArgument(x:String)" />
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>CreateTicket_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Activities.System.Collections</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="CreateTicket" sap:VirtualizedContainerService.HintSize="902.4000000000001,5534.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message : Create Ticket Start" sap:VirtualizedContainerService.HintSize="583.2,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Trace" Message="[&quot;[CreateTicket ]-[Process Start]-[Success]&quot;]" />
+    <TryCatch DisplayName="Try Catch : Create Ticket Handler" sap:VirtualizedContainerService.HintSize="583.2,5171.2" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <TryCatch.Variables>
+        <Variable x:TypeArguments="ui:UiElement" Name="brswTicketScreen" />
+        <Variable x:TypeArguments="scg:List(x:String)" Default="[New List(Of String)]" Name="lstUseragents" />
+      </TryCatch.Variables>
+      <TryCatch.Try>
+        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Create Ticket" sap:VirtualizedContainerService.HintSize="546.4,4908" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" OpenMode="Never" OutUiElement="[brswTicketScreen]" ScopeGuid="d4f3ec34-5370-43f1-8369-3d578720c70e" Version="V2">
+          <uix:NApplicationCard.Body>
+            <ActivityAction x:TypeArguments="x:Object">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+              </ActivityAction.Argument>
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="512.8,4691.2" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="HandlePopup " sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Logic\HandlePopup.xaml">
+                  <ui:InvokeWorkflowFile.Arguments>
+                    <InArgument x:TypeArguments="x:String" x:Key="in_WindowSelector">[brswTicketScreen.Selector.Text]</InArgument>
+                  </ui:InvokeWorkflowFile.Arguments>
+                </ui:InvokeWorkflowFile>
+                <uix:NSelectItem DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Select Item 'Ticket Type'" sap:VirtualizedContainerService.HintSize="479.2,189.6" sap2010:WorkflowViewState.IdRef="NSelectItem_1" Item="[in_strTicketType]" ScopeIdentifier="d4f3ec34-5370-43f1-8369-3d578720c70e" Version="V4">
+                  <uix:NSelectItem.Items>
+                    <scg:List x:TypeArguments="x:String" Capacity="50">
+                      <x:String>Operations - ACH Reject - Nacha</x:String>
+                      <x:String>Operations -Account Declined- Working on Approval</x:String>
+                      <x:String>Operations - ACH Reject - Non NACHA</x:String>
+                      <x:String>Operations -Account Pending- Working on Approval</x:String>
+                      <x:String>Operations -Add Clover Care</x:String>
+                      <x:String>Operations -Add/Remove/Edit Entitlements</x:String>
+                      <x:String>Operations- Account Maintenance Update</x:String>
+                      <x:String>Operations -Banking Account Update</x:String>
+                      <x:String>Operations -Chargeback</x:String>
+                      <x:String>Operations - Check/ACH Service Setup</x:String>
+                      <x:String>Operations - Close Acct/Close Gateway/Close ACH</x:String>
+                      <x:String>Operations -Create EOF</x:String>
+                      <x:String>Finance -Create Invoice</x:String>
+                      <x:String>Operations -Equipment Lease</x:String>
+                      <x:String>Operations - Pricing Adjustment - Fee Change Request</x:String>
+                      <x:String>Finance - Inventory Adjustment</x:String>
+                      <x:String>Operations -Login/Password Reset</x:String>
+                      <x:String>Finance - Merchant Cash Advance</x:String>
+                      <x:String>Operations - Misc</x:String>
+                      <x:String>PCI Compliance</x:String>
+                      <x:String>Operations -Refund Request (Via Internal Volt)</x:String>
+                      <x:String>Operations -Refund Request (Via Processor)</x:String>
+                      <x:String>Operations -Place on Hold/Remove Hold/Seasonal Account/Reinstate</x:String>
+                      <x:String>Tech Support- Request for Credit Card Full Number</x:String>
+                      <x:String>Operations -Risk Related Inquires-Issues</x:String>
+                      <x:String>Operations -Statement(s) Request</x:String>
+                      <x:String>Tech Support - Supply Delivery Request</x:String>
+                      <x:String>Tech Support - Add/Remove Auto-Close</x:String>
+                      <x:String>Tech Support - Datawire Setup</x:String>
+                      <x:String>Tech Support - Equipment Return</x:String>
+                      <x:String>Tech Support - Force Close Batch</x:String>
+                      <x:String>Tech Support - Gateway Issue</x:String>
+                      <x:String>Tech Support - Gateway Setup / Gateway Close</x:String>
+                      <x:String>Tech Support - Terminal Adjustments</x:String>
+                      <x:String>Tech Support - MISC</x:String>
+                      <x:String>Tech Support - Order Equipment</x:String>
+                      <x:String>Tech Support - Replace Equipment</x:String>
+                      <x:String>Tech Support - Re-program</x:String>
+                      <x:String>Tech Support - Terminal Issue</x:String>
+                      <x:String>Tech Support - Terminal Training</x:String>
+                      <x:String>Operations - Transaction/Batch Unknown Discrepancy</x:String>
+                      <x:String>Operations -UW Request For Boarding</x:String>
+                      <x:String>Operations -Welcome Email</x:String>
+                      <x:String>Finance - New Agent Setup</x:String>
+                      <x:String>NMI - Update Gateway Account</x:String>
+                      <x:String>Tech Support - Order Equipment - Lease</x:String>
+                      <x:String>Tech Support - Bulk Swap</x:String>
+                      <x:String>EOF</x:String>
+                      <x:String>EOF- Parky</x:String>
+                      <x:String>Clover Account Closure</x:String>
+                    </scg:List>
+                  </uix:NSelectItem.Items>
+                  <uix:NSelectItem.Target>
+                    <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" ContentHash="v0XB7CuPe0O8THZ6vikkFQ" CvElementArea="489, 355, 743, 34" CvType="InputBox" DesignTimeRectangle="488, 356, 745, 32" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' class='select-prefix__control css-13cymwt-control' aaname='' tag='DIV' /&gt;" Guid="2c13e74a-9c7a-43b0-a5f0-0d5563873864" InformativeScreenshot="4082cc9b864a466608fd8e898eec2c85.png" IsResponsive="True" Reference="uKr98G-8H0W1KiGgixwOQA/kkqS5NkOME-QbyBlhd6Jrw" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 365, 77, 16" CvTextArgument="Ticket Type:" CvType="Text" DesignTimeRectangle="356, 363, 76, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Ticket Type:' check:innerText='Ticket Type:' /&gt;" Guid="4a1ab046-e2e8-474d-a8b5-25cd4ca7bfa7" SearchSteps="FuzzySelector, CV" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:NSelectItem.Target>
+                </uix:NSelectItem>
+                <ui:LogMessage DisplayName="Log Message : Ticket Type" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Trace" Message="[&quot;[CreateTicket ]-[Selected Ticket Type : &quot;+in_strTicketType+&quot;]-[Success]&quot;]" />
+                <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Click 'Priority'" sap:VirtualizedContainerService.HintSize="479.2,225.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d4f3ec34-5370-43f1-8369-3d578720c70e" Version="V4">
+                  <uix:NClick.Target>
+                    <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" ContentHash="FQ0JgCK_y06XwHTRitT0TA" CvTextArea="516, 417, 43, 12" CvTextArgument="Normal" CvType="Text" DesignTimeRectangle="488, 412, 79, 24" DesignTimeScaleFactor="1" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' class='custom-tags big light-blue-darker  normal' aaname='' tag='DIV' check:innerText='Normal' /&gt;" Guid="745c7e5d-07ba-49d0-8991-38d6cb4db024" InformativeScreenshot="2e70f384bfea66dea37c5add7a2f1981.png" Reference="uKr98G-8H0W1KiGgixwOQA/rqSKVoRwLkCK6edwC_CCog" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 417, 51, 16" CvTextArgument="Priority:" CvType="Text" DesignTimeRectangle="356, 415, 50, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Priority:' check:innerText='Priority:' /&gt;" Guid="9b5378fb-ba6a-4f59-80b7-f96117ee4a8f" SearchSteps="FuzzySelector, CV" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:NClick.Target>
+                  <uix:NClick.VerifyOptions>
+                    <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                      <uix:VerifyExecutionOptions.Retry>
+                        <InArgument x:TypeArguments="x:Boolean" />
+                      </uix:VerifyExecutionOptions.Retry>
+                      <uix:VerifyExecutionOptions.Timeout>
+                        <InArgument x:TypeArguments="x:Double" />
+                      </uix:VerifyExecutionOptions.Timeout>
+                    </uix:VerifyExecutionOptions>
+                  </uix:NClick.VerifyOptions>
+                </uix:NClick>
+                <ui:LogMessage DisplayName="Log Message : Ticket Priority" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Trace" Message="[&quot;[CreateTicket ]-[Clicked Ticket Priority : &quot;+in_strTicketType+&quot;]-[Success]&quot;]" />
+                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Type Into 'Due Date'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="479.2,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="d4f3ec34-5370-43f1-8369-3d578720c70e" Text="[in_strDueDate]" Version="V4">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" ContentHash="FXorXOiu_UmtPD4dJloxdw" CvElementArea="490, 511, 624, 33" CvType="InputBox" DesignTimeRectangle="521, 512, 584, 32" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='INPUT' class='input' aaname='' /&gt;" Guid="0370a527-f873-4306-b6a8-169ca7db14eb" InformativeScreenshot="dae360fe0775646891cb0375b8243ee3.png" IsResponsive="True" Reference="uKr98G-8H0W1KiGgixwOQA/KPokfpyExkmrj_rzm6Z0SA" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 521, 65, 13" CvTextArgument="Due Date:" CvType="Text" DesignTimeRectangle="356, 519, 64, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Due Date:' check:innerText='Due Date:' /&gt;" Guid="b08062c2-ec4e-43ea-8799-4d0c1ba80c84" SearchSteps="FuzzySelector, CV" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                  <uix:NTypeInto.VerifyOptions>
+                    <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <InArgument x:TypeArguments="x:Boolean" />
+                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                        <InArgument x:TypeArguments="x:Double" />
+                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    </uix:VerifyExecutionTypeIntoOptions>
+                  </uix:NTypeInto.VerifyOptions>
+                </uix:NTypeInto>
+                <ui:LogMessage DisplayName="Log Message : Ticket Due Date" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Trace" Message="[&quot;[CreateTicket ]-[Entered Ticket DueDate : &quot;+in_strDueDate+&quot;]-[Success]&quot;]" />
+                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Type Into 'Subject'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="479.2,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="d4f3ec34-5370-43f1-8369-3d578720c70e" Text="[in_strSubject]" Version="V4">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" ContentHash="htnXGFfqnUG1fzGqjj2W2A" CvElementArea="486, 760, 746, 33" CvType="InputBox" DesignTimeRectangle="488, 761, 745, 32" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='INPUT' class='form-field-input' placeholder='Enter Subject' aaname='' /&gt;" Guid="8618c217-6f45-422e-89e9-720b60f31bff" InformativeScreenshot="1ad8f0fa3eb83d6d1f67df2ce8769773.png" IsResponsive="True" Reference="uKr98G-8H0W1KiGgixwOQA/IvObicGUsUelnptgWHIE-Q" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 770, 52, 16" CvTextArgument="Subject:" CvType="Text" DesignTimeRectangle="356, 768, 51, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Subject:' check:innerText='Subject:' /&gt;" Guid="c074a02a-c9b7-40a0-a0f9-0faa31ed2f3f" SearchSteps="FuzzySelector, CV" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                  <uix:NTypeInto.VerifyOptions>
+                    <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <InArgument x:TypeArguments="x:Boolean" />
+                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                        <InArgument x:TypeArguments="x:Double" />
+                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    </uix:VerifyExecutionTypeIntoOptions>
+                  </uix:NTypeInto.VerifyOptions>
+                </uix:NTypeInto>
+                <ui:LogMessage DisplayName="Log Message : Ticket Subject" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Trace" Message="[&quot;[CreateTicket ]-[Entered Ticket Subject : &quot;+in_strSubject+&quot;]-[Success]&quot;]" />
+                <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Type Into 'Description'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="479.2,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="d4f3ec34-5370-43f1-8369-3d578720c70e" Text="[in_strDescription]" Version="V4">
+                  <uix:NTypeInto.Target>
+                    <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" ContentHash="q5sRME-Qc0aXlmy4iCfWJA" CvTextArea="503, 827, 314, 16" CvTextArgument="Enter your description or copy and paste an image" CvType="Text" DesignTimeRectangle="502, 823, 729, 82" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TEXTAREA' class='input' placeholder='Enter your description or copy and paste an image' aaname='' /&gt;" Guid="b9633acf-9d02-46c0-a2e9-1d3f3635a6cb" InformativeScreenshot="8501000b47666487522b55f558cd5f0b.png" IsResponsive="True" Reference="uKr98G-8H0W1KiGgixwOQA/yEanT-y7jUCNi_hQbuHLkg" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 822, 77, 16" CvTextArgument="Description:" CvType="Text" DesignTimeRectangle="356, 820, 76, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Description:' check:innerText='Description:' /&gt;" Guid="7175ae31-baa5-4d00-afe1-364db8ca2b34" SearchSteps="FuzzySelector, CV" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:NTypeInto.Target>
+                  <uix:NTypeInto.VerifyOptions>
+                    <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                      <uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <InArgument x:TypeArguments="x:Boolean" />
+                      </uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                        <InArgument x:TypeArguments="x:Double" />
+                      </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    </uix:VerifyExecutionTypeIntoOptions>
+                  </uix:NTypeInto.VerifyOptions>
+                </uix:NTypeInto>
+                <ui:LogMessage DisplayName="Log Message : Ticket Description" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Trace" Message="[&quot;[CreateTicket ]-[Entered Ticket Description : &quot;+in_strDescription+&quot;]-[Success]&quot;]" />
+                <uix:NMouseScroll KeyModifiers="{x:Null}" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" Direction="Down" DisplayName="Mouse Scroll To Down" sap:VirtualizedContainerService.HintSize="479.2,168.8" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" MovementUnits="10" Version="V4" />
+                <ui:LogMessage DisplayName="Log Message : Page Scroll Down" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Trace" Message="[&quot;[CreateTicket ]-[Scroll down page]-[Success]&quot;]" />
+                <uix:NForEachUiElement DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="For Each UI Element Users" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='CurrentElement'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" sap:VirtualizedContainerService.HintSize="479.2,923.2" sap2010:WorkflowViewState.IdRef="NForEachUiElement_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="d4f3ec34-5370-43f1-8369-3d578720c70e" Version="V4">
+                  <uix:NForEachUiElement.Body>
+                    <ActivityAction x:TypeArguments="x:Int32">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,624" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                        <Sequence.Variables>
+                          <Variable x:TypeArguments="x:String" Name="strAgentName" />
+                        </Sequence.Variables>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="text" DisplayName="Get Agent Text Attribute" sap:VirtualizedContainerService.HintSize="382.4,220" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" InUiElement="[CurrentElement]" Result="[strAgentName]" Version="V4" />
+                        <ui:LogMessage DisplayName="Log Message : Retrived Agents name" sap:VirtualizedContainerService.HintSize="382.4,176" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Trace" Message="[&quot;[CreateTicket ]-[Retrived Assigned Agent Name : &quot;+strAgentName+&quot;]-[Success]&quot;]" />
+                        <uasc:AppendItemToCollection x:TypeArguments="x:String" Collection="[lstUseragents]" DisplayName="Append Items to Collection" sap:VirtualizedContainerService.HintSize="382.4,166.4" sap2010:WorkflowViewState.IdRef="AppendItemToCollection`1_1">
+                          <uasc:AppendItemToCollection.Items>
+                            <scg:List x:TypeArguments="InArgument(x:String)" Capacity="4">
+                              <InArgument x:TypeArguments="x:String">[strAgentName]</InArgument>
+                            </scg:List>
+                          </uasc:AppendItemToCollection.Items>
+                        </uasc:AppendItemToCollection>
+                      </Sequence>
+                    </ActivityAction>
+                  </uix:NForEachUiElement.Body>
+                  <uix:NForEachUiElement.Target>
+                    <uix:TargetAnchorable BrowserURL="https://www.voltmscrm.com/v2/helpdesk/new?mid=513323080112261&amp;return=%2Fv2%2Fmerchant%2F513323080112261%2Fdetails%3Fmid%3D513323080112261%26range%3D14%23helpdesk" ContentHash="gGMQcxtCpUuzG4Xpp13Tng" DesignTimeRectangle="622, 989, 604, 78" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' tableCol='2' tableRow='10' tag='DIV' /&gt;" Guid="7c231647-eba7-404c-8f58-abd37be3b3ec" InformativeScreenshot="926a81fee971555bb72750402f648843.png" Reference="uKr98G-8H0W1KiGgixwOQA/DWkma0p5zUe6ZrkmsJxuKw" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="Selector" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete" />
+                  </uix:NForEachUiElement.Target>
+                  <uix:NForEachUiElement.Variables>
+                    <Variable x:TypeArguments="ui:UiElement" Name="CurrentElement" />
+                  </uix:NForEachUiElement.Variables>
+                  <uix:NForEachUiElement.VariablesMetadata>
+                    <scg:List x:TypeArguments="uuam:VariableMetadata" x:Key="Column0" Capacity="4">
+                      <uuam:VariableMetadata Name="CurrentElement" Type="ui:UiElement" />
+                      <uuam:VariableMetadata Name="CurrentElement_Label" Type="x:String" />
+                    </scg:List>
+                  </uix:NForEachUiElement.VariablesMetadata>
+                </uix:NForEachUiElement>
+                <Assign DisplayName="Assign Agents" sap:VirtualizedContainerService.HintSize="479.2,114.4" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:String">[out_strAgents]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:String">[String.Join(",",lstUseragents)]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <ui:LogMessage DisplayName="Log Message : Email Agents name" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Trace" Message="[&quot;[CreateTicket ]-[Final Agent list : &quot;+out_strAgents+&quot;]-[Success]&quot;]" />
+                <InvokeMethod DisplayName="Clear List" sap:VirtualizedContainerService.HintSize="479.2,170.4" sap2010:WorkflowViewState.IdRef="InvokeMethod_1" MethodName="Clear">
+                  <InvokeMethod.TargetObject>
+                    <InArgument x:TypeArguments="scg:List(x:String)">[lstUseragents]</InArgument>
+                  </InvokeMethod.TargetObject>
+                </InvokeMethod>
+                <ui:LogMessage DisplayName="Log Message : Temp List Clear" sap:VirtualizedContainerService.HintSize="479.2,176" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Trace" Message="[&quot;[CreateTicket ]-[Cleared temp stored agent list]-[Success]&quot;]" />
+                <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Click 'Create Ticket'" sap:VirtualizedContainerService.HintSize="479.2,225.6" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d4f3ec34-5370-43f1-8369-3d578720c70e" Version="V4">
+                  <uix:NClick.Target>
+                    <uix:TargetAnchorable BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="bb97eb82-c3a8-4ab5-b7da-e9cd1de67fce" ContentHash="GP1eUNayVEu9hht7liJhvA" CvElementArea="1747, 186, 144, 35" CvType="Button" DesignTimeRectangle="1748, 188, 142, 32" DesignTimeScaleFactor="1" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Create Ticket' tag='BUTTON' type='button' class='button-component icons-with-text  size-small mode-dark-green contained ' aaname='Create Ticket' check:innerText='Create Ticket' /&gt;" Guid="4bb16d35-17a3-4eee-bc49-89f2828116a8" InformativeScreenshot="0f6ad7bc07f8c75dbf273ecf2c5d3369.png" Reference="uKr98G-8H0W1KiGgixwOQA/ypiUedETokeICiGqaLVUww" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="bb97eb82-c3a8-4ab5-b7da-e9cd1de67fce" CvElementArea="1747, 186, 144, 35" CvTextArea="1786, 197, 90, 13" CvTextArgument="Create Ticket" CvType="Button" DesignTimeRectangle="1788, 194, 86, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='layout-container' tag='P' type='' class='button-text' aaname='Create Ticket' check:innerText='Create Ticket' /&gt;" Guid="4b3044c6-a9a5-4baf-bac7-c3f83edcd6e5" SearchSteps="FuzzySelector, CV" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:NClick.Target>
+                  <uix:NClick.VerifyOptions>
+                    <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                      <uix:VerifyExecutionOptions.Retry>
+                        <InArgument x:TypeArguments="x:Boolean" />
+                      </uix:VerifyExecutionOptions.Retry>
+                      <uix:VerifyExecutionOptions.Timeout>
+                        <InArgument x:TypeArguments="x:Double" />
+                      </uix:VerifyExecutionOptions.Timeout>
+                    </uix:VerifyExecutionOptions>
+                  </uix:NClick.VerifyOptions>
+                </uix:NClick>
+                <ui:LogMessage DisplayName="Log Message : Create Tickets " sap:VirtualizedContainerService.HintSize="479.2,168.8" sap2010:WorkflowViewState.IdRef="LogMessage_14" Level="Trace" Message="[&quot;[CreateTicket ]-[Clicked on create ticket]-[Success]&quot;]" />
+              </Sequence>
+            </ActivityAction>
+          </uix:NApplicationCard.Body>
+          <uix:NApplicationCard.TargetApp>
+            <uix:TargetApp Area="1912, -8, 1936, 1048" BrowserType="Chrome" ContentHash="W83QYZT4dUC_vpwlyMypzQ" IconBase64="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" InformativeScreenshot="e9b00b60069574cf2ecec7a6a77f7e93.jpg" Reference="uKr98G-8H0W1KiGgixwOQA/PlBj3z97yUu4GfLGUmqB2Q" Selector="&lt;html app='chrome.exe' title='Create Ticket' /&gt;" Title="Create Ticket" Url="https://www.voltmscrm.com/v2/helpdesk/new?mid=513323080120561&amp;return=%2Fv2%2Fmerchant%2F513323080120561%2Fdetails%3Fmid%3D513323080120561%26range%3D14%23helpdesk" Version="V1" />
+          </uix:NApplicationCard.TargetApp>
+        </uix:NApplicationCard>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="549.6,23.2" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Catch Body 005" sap:VirtualizedContainerService.HintSize="416,282.4" sap2010:WorkflowViewState.IdRef="Sequence_7">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log Message : Exception 005" sap:VirtualizedContainerService.HintSize="382.4,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_15" Level="Error" Message="[&quot;Exception Occured at: &quot;+exception.Message]" />
+              <Rethrow DisplayName="Rethrow Same Exception 005" sap:VirtualizedContainerService.HintSize="382.4,48" sap2010:WorkflowViewState.IdRef="Rethrow_2" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+    <ui:LogMessage DisplayName="Log Message : Create Ticket End" sap:VirtualizedContainerService.HintSize="583.2,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Trace" Message="[&quot;[CreateTicket ]-[Process End]-[Success]&quot;]" />
+  </Sequence>
+</Activity>

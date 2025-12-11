@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Create Ticket",
+  "Type": "Screen",
+  "Id": "PlBj3z97yUu4GfLGUmqB2Q",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/PlBj3z97yUu4GfLGUmqB2Q",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/SW3z1yRbSEOBD-vdEOiG1Q",
+  "Created": "2025-12-02T06:46:59.2381632Z",
+  "Updated": "2025-12-02T06:47:50.6331185Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

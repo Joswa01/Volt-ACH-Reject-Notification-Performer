@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YbTCB7UjMEmHK1NjxHY95Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080300734/details" CVScreenId="a0b8e962-16bb-400f-a414-d64263393fef" CvTextArea="519, 403, 114, 13" CvType="AnyWordGroup" DesignTimeRectangle="521, 400, 112, 21" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl class='flexible-table-cell' type='' tag='DIV' /&gt;" Guid="9ba21573-d7f8-43ed-aba8-1344bc34df2d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='LAS METS DE GUAYNABO' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a0b8e962-16bb-400f-a414-d64263393fef" CvTextArea="519, 367, 45, 13" CvTextArgument="Subject" CvType="Text" DesignTimeRectangle="521, 363, 113, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Subject' class='shared-table-head-cell__label' type='' tag='DIV' check:innerText='Subject' /&gt;" Guid="5b60df5d-5cee-4205-98a9-6e86f80aee31" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f38ec0b1a22a39bbee60275bf6df2acc.png" xmlns="">0MUMkXPqRQ0OXVLwypdJAiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

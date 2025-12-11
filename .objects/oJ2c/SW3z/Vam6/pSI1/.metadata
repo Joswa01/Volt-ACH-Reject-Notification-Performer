@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Volume and Transactions",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "pSI1PEWiOE6dEzet7Wl9Vg",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/pSI1PEWiOE6dEzet7Wl9Vg",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/Vam6fyUPPUKih3RHEatpHQ",
+  "Created": "2025-12-02T05:25:57.7204287Z",
+  "Updated": "2025-12-02T05:25:57.7204287Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

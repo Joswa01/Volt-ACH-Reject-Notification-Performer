@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kwG5bIXiKkW8S0wraORf1A" Reference="uKr98G-8H0W1KiGgixwOQA/DAuHPR_Py0SFWvIAYax7vQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080113228/details" CVScreenId="13326071-7dc6-4d03-9b75-934b2d79176c" CvTextArea="841, 655, 131, 17" CvType="AnyWordGroup" DesignTimeRectangle="832, 653, 150, 24" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='merchant-daily-deposits-table__date-text' parentid='layout-container' tag='SPAN' type='' /&gt;" Guid="23118e98-4df6-44b2-b690-6fb8e8e2e682" ScopeSelectorArgument="[brswElement.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="13326071-7dc6-4d03-9b75-934b2d79176c" CvTextArea="442, 654, 135, 22" CvTextArgument="Daily Deposits" CvType="Text" DesignTimeRectangle="444, 650, 133, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' type='' class='shared-table-title__title' aaname='Daily Deposits' check:innerText='Daily Deposits' /&gt;" Guid="c71fcd77-b38b-4032-b8dd-11ee5c33fff1" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b2029c0e4ccaeccf2394e3828663eb26.png" xmlns="">0SpfwuUp64EG5ChW3VWS4MA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

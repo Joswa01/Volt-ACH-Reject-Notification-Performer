@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Account Status",
+  "Type": "Element",
+  "Id": "vSNKAq1m9kOHKjKjg5LBug",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/vSNKAq1m9kOHKjKjg5LBug",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/Vam6fyUPPUKih3RHEatpHQ",
+  "Created": "2025-12-02T05:22:58.3625523Z",
+  "Updated": "2025-12-02T05:22:58.3625523Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

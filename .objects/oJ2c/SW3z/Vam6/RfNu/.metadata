@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add New Ticket",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "RfNuCpWrLEu8G9CSi2AFOw",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/RfNuCpWrLEu8G9CSi2AFOw",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/Vam6fyUPPUKih3RHEatpHQ",
+  "Created": "2025-12-02T06:42:57.5433807Z",
+  "Updated": "2025-12-02T06:42:57.5433807Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

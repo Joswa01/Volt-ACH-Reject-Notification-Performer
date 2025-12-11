@@ -1,0 +1,14 @@
+﻿{
+  "Name": "My Merchants",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "cwCf11EkXkOKVGMZpoN9MA",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/cwCf11EkXkOKVGMZpoN9MA",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/FtLl7DTZUEacS4Rw3O66pA",
+  "Created": "2025-12-09T06:17:30.3046537Z",
+  "Updated": "2025-12-09T06:17:30.3046537Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

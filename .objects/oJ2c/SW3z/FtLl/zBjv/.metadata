@@ -1,0 +1,16 @@
+﻿{
+  "Name": "SwitchToTable",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "zBjvsoQEwkix90T_-J6qQw",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/zBjvsoQEwkix90T_-J6qQw",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/FtLl7DTZUEacS4Rw3O66pA",
+  "Created": "2025-11-18T11:57:03.3865621Z",
+  "Updated": "2025-11-18T11:57:18.3531486Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

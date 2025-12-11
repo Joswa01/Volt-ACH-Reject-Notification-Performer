@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="29PY9UJWsEiVZNeR6YIqwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080113558/details" CVScreenId="b8c3a783-abe4-43cf-88ce-f26ab334ef90" CvTextArea="1340, 326, 95, 21" CvType="AnyWordGroup" DesignTimeRectangle="1343, 323, 93, 27" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='tab-bar-item-component-legacy__text' type='' parentid='layout-container' tag='SPAN' /&gt;" Guid="720b2314-8f45-4e63-b30d-3c882898802c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='110 SERVICE STATION ECOMAX' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b8c3a783-abe4-43cf-88ce-f26ab334ef90" CvTextArea="1264, 326, 58, 17" CvTextArgument="Profile" CvType="Text" DesignTimeRectangle="1265, 323, 58, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Profile' class='tab-bar-item-component-legacy__text' type='' parentid='layout-container' tag='SPAN' check:innerText='Profile' /&gt;" Guid="a9a7dabf-18d7-469d-afea-48b59f2827f1" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c075fad8cc1a15e6636333f4d5ce45aa.png" xmlns="">0UzAmSM7MakmqpNZRP_0KmQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

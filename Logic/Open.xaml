@@ -1,0 +1,431 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Open" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+    <x:Property Name="in_TransactionItem" Type="InArgument(ui:QueueItem)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Open_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Open" sap:VirtualizedContainerService.HintSize="1309.6,5021.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Boolean" Name="boolElement" />
+      <Variable x:TypeArguments="x:Boolean" Name="boolDashboardFound" />
+      <Variable x:TypeArguments="x:String" Name="strFileName" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message : Open Application Start" sap:VirtualizedContainerService.HintSize="1309.6,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Trace" Message="[&quot;[Open]-[Open Application Start]=[Success]&quot;]" />
+    <TryCatch DisplayName="Try Catch : Application Handler" sap:VirtualizedContainerService.HintSize="1309.6,4658.4" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+      <TryCatch.Variables>
+        <Variable x:TypeArguments="ui:UiElement" Name="brswLogin" />
+      </TryCatch.Variables>
+      <TryCatch.Try>
+        <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Login" sap:VirtualizedContainerService.HintSize="1272.8,4395.2" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" OpenMode="IfNotOpen" OutUiElement="[brswLogin]" ScopeGuid="be4660c7-8bad-40b6-8149-24abd85b9c37" Version="V2">
+          <uix:NApplicationCard.Body>
+            <ActivityAction x:TypeArguments="x:Object">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+              </ActivityAction.Argument>
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="1239.2,4178.4" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:Activate DelayBefore="{x:Null}" DelayMS="{x:Null}" ContinueOnError="True" DisplayName="Activate Window" sap:VirtualizedContainerService.HintSize="1205.6,56.8" sap2010:WorkflowViewState.IdRef="Activate_1">
+                  <ui:Activate.Target>
+                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="7f701e4e-370f-4346-bbb1-111a1ea035d6">
+                      <ui:Target.TimeoutMS>
+                        <InArgument x:TypeArguments="x:Int32" />
+                      </ui:Target.TimeoutMS>
+                      <ui:Target.WaitForReady>
+                        <InArgument x:TypeArguments="ui:WaitForReady" />
+                      </ui:Target.WaitForReady>
+                    </ui:Target>
+                  </ui:Activate.Target>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:Activate>
+                <ui:ShowWindow Window="{x:Null}" DisplayName="Show Front Window" sap:VirtualizedContainerService.HintSize="1205.6,56.8" sap2010:WorkflowViewState.IdRef="ShowWindow_1" />
+                <ui:LogMessage DisplayName="Log Message : Open Application " sap:VirtualizedContainerService.HintSize="1205.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Trace" Message="[&quot;[Open]-[Application Open Successfull]=[Success]&quot;]" />
+                <Pick DisplayName="Pick Login Process" sap:VirtualizedContainerService.HintSize="1205.6,3544" sap2010:WorkflowViewState.IdRef="Pick_1">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <PickBranch DisplayName="PickBranch -- Login" sap:VirtualizedContainerService.HintSize="572.8,3465.6" sap2010:WorkflowViewState.IdRef="PickBranch_1">
+                    <PickBranch.Variables>
+                      <Variable x:TypeArguments="ss:SecureString" Name="secPassword" />
+                      <Variable x:TypeArguments="x:String" Name="strUsername" />
+                    </PickBranch.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <PickBranch.Trigger>
+                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="ElementExists - Login Button" sap:VirtualizedContainerService.HintSize="334.4,144" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Framework\ElementExists.xaml">
+                        <ui:InvokeWorkflowFile.Arguments>
+                          <InOutArgument x:TypeArguments="x:Boolean" x:Key="io_boolElementFound">[boolElement]</InOutArgument>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_strSelector">&lt;html app='chrome.exe' title='Login' /&gt;&lt;webctrl tag='BUTTON' parentclass='login-form' visibleinnertext='Log In' /&gt;</InArgument>
+                          <InArgument x:TypeArguments="x:Int32" x:Key="in_intTimeout">60000</InArgument>
+                        </ui:InvokeWorkflowFile.Arguments>
+                      </ui:InvokeWorkflowFile>
+                    </PickBranch.Trigger>
+                    <Sequence DisplayName="Login Page" sap:VirtualizedContainerService.HintSize="483.2,3121.6" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:LogMessage DisplayName="Log Message : Login Button Exists" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Trace" Message="[&quot;[Open]-[Login Button Found: &quot;+boolElement.ToString+&quot;]=[Success]&quot;]" />
+                      <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="Volt Merchant CRM Credentials" CacheStrategy="None" DisplayName="Get Credential - Volt Merchant" FolderPath="Operations/ACH Reject Notification" sap:VirtualizedContainerService.HintSize="449.6,175.2" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[secPassword]" Username="[strUsername]" />
+                      <ui:LogMessage DisplayName="Log Message : Retrive Credentials from Asset" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Trace" Message="[&quot;[Open]-[Retrived volt credentials from the Asset]=[Success]&quot;]" />
+                      <uix:NTypeInto ActivateBefore="True" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Type Into 'Username'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="449.6,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="be4660c7-8bad-40b6-8149-24abd85b9c37" Text="[strUsername]" Version="V4">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CVScreenId="30c81e75-d725-4053-8d8c-3dff8dc89753" ContentHash="FbjKGp9P-kKd0WhhaxHHPw" CvElementArea="764, 622, 410, 63" CvType="InputBox" DesignTimeRectangle="765, 618, 408, 67" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='FIELDSET' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='FIELDSET' type='' class='input-fieldset input-fieldset--active' aaname='' /&gt;" Guid="4d2151ab-0a8a-43a9-b538-93af9e723e31" ImageBase64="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" InformativeScreenshot="3faceb7dc180152a3d71123e5ba84c37.png" Reference="uKr98G-8H0W1KiGgixwOQA/ue4k4OSD_UGReGPOd7ZtJg" ScopeSelectorArgument="[brswLogin.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="30c81e75-d725-4053-8d8c-3dff8dc89753" CvElementArea="764, 622, 410, 63" CvType="InputBox" DesignTimeRectangle="777, 618, 81, 15" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='field-label-shared field-label-shared--active' aaname='' check:text='Username' /&gt;" Guid="daf8d637-8664-4d60-9f54-18ceceecfea6" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFUAAAATCAYAAADh9EErAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAP0SURBVFhH7ZX7S5NhFMf9O/oLxJ/sB5EoMgijRCsssssqFKyMiEhTCi9t5Fo3Mi0dWMrK5SxatNm2d7mru7rNXfXfOfE99L6877NihQ6K3h++4HvOec7l85xnNjQ2NpKu3VWDaNC1c+lQ66CaUD0eD21vb5PFYvkj3/8sHWod9NdCbW9vZ4n2f0G7CrWnp4d8Ph9VKhXa2tqidDpNZrOZmpqa2D8+Pk7JZJJ9xWKR7HY7tba2sm9oaIhtfr+fVldXOWZlZYVsNhvXmJ+fp3A4zLkRNzMzo+QdGBjgM+VymWPz+TzHNzc3s1+dIxqNcu5UKkWDg4OcB/HIi3k6OjqU+dTzQGtra2QwGKo4iNo1qC0tLeT1epXiLpeLEokEBQIBamtro5GREW4+k8mQ2+1meIjFwMglQ4WtUCjwMLOzswoQOa8kSQwvm81SX18fnwUs5EY/qIuLQ7zJZGK/nKNUKnHdYDCoXCzyoB8sAGKsViufAdxQKMS1UBMxuVyOIpFIzRe0a1BRCAXVRbFJnZ2dCnA01d/fr/iwiQDQ3d2tQAX03t5epYYMxOFwKJvpdDoZCl4BvrGRsg8aHh7mXMivzoFvxHV1dVE8HmdgExMTHGM0GvkbM+F7amqKL2Z6elrJi1jkRayag6gG3949dOfAvl8q+gPchxfPq3wxSVJ8wwf3U9j1hYfNpZL07eNHslvMNHbsCD0ynKdsMsmxosrFIr0ZvUeLE2NULpUo5pc4l1xDWn5fVV+0WYduUzIU5Fzq3OjvZ/GTZ07Rxvo6FXJZmrrazzal/o8zAeenql5leZfeaTiAoVoNIihRckPuxQWNHYMDQKVcpiXzJNvuHj7EzQEoIG5VKpSORMh6Z5A202kqFQq0Lvn4omSFXF/o1c0bVUOJ9X8F1XL+LGXica4FsMiZCAR4y3YCNex2aXKqtfL8maZHUTWhLj95zA1mYjEeQLbP3b5Fxc1NKuRy9GLgCtuMJzo1ZyP451Esks1kpPg3PzdtM91X/LiYR4Zz/Lc4lCwRiGgDFMABJMCC3/Hs6Y6hfrbO8auTHMual/Pw7BkaPdqu6VFUTah4vvJPQCGbpajXw4WxdSjqtS9xHD/xRIKfPuIRgyaxoU8uX2SYOAPBhxjEpsIhMp08XjWULBGIaMNZbJO8VTiPy94pVCxQOhrRbGsyGOTcr++OVHFSqyZUCI173r3lrURzKARYn17OKLcI+J/nZim/scGwEYPtxu+dnGdhbJQy8Rj7xBziULJEID+zTV+/xrVQFxe/urigySXG/w5U6PGlCxT1fOWfOJwv5fMUcDrpweluTY+ifguqrj+TDrUO0qHWQTrUOkiHWgd9B2RwDvmO1zCSAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                        <uix:NTypeInto.VerifyOptions>
+                          <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          </uix:VerifyExecutionTypeIntoOptions>
+                        </uix:NTypeInto.VerifyOptions>
+                      </uix:NTypeInto>
+                      <ui:LogMessage DisplayName="Log Message : Entered Username" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Trace" Message="[&quot;[Open]-[Entered Username]=[Success]&quot;]" />
+                      <uix:NTypeInto ActivateBefore="True" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Type Into 'Password'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="449.6,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_4" IsPassword="True" ScopeIdentifier="be4660c7-8bad-40b6-8149-24abd85b9c37" SecureText="[secPassword]" Version="V4">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable CVScreenId="30c81e75-d725-4053-8d8c-3dff8dc89753" ContentHash="uyVkvA2nwEa83Jp9hikO4Q" CvElementArea="763, 721, 413, 62" CvType="InputBox" DesignTimeRectangle="765, 724, 408, 57" DesignTimeScaleFactor="1.25" ElementType="InputBoxPassword" FullSelectorArgument="&lt;webctrl id='password' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='form-field-input' aaname='Password' /&gt;" Guid="80af8993-315a-4799-926a-4497c1455389" ImageBase64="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" InformativeScreenshot="05f213b7d769594e62d7ce260c83dbf8.png" Reference="uKr98G-8H0W1KiGgixwOQA/bUDGc4RdnE-Hi9YG9AiZlQ" ScopeSelectorArgument="[brswLogin.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="30c81e75-d725-4053-8d8c-3dff8dc89753" CvElementArea="763, 721, 413, 62" CvType="InputBox" DesignTimeRectangle="780, 738, 87, 30" ElementType="Text" FullSelectorArgument="&lt;webctrl class='field-label-shared' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl class='field-label-shared' tag='LABEL' type='' aaname='' check:text='Password' /&gt;" Guid="f6d87c40-afb6-46bf-aa32-c22c42c89ce1" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFsAAAAiCAYAAAAwG6WQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAARTSURBVGhD7ZZXT1RBFMf5WkZjTIxGE6MmJkaMxmCwxFgQGxjAFoogxYIQRZpIFQR2QXFZirBL2XbZBb7OMf+j5zo7d8nuwzIPMg//h3vnTPudMqfgwYF9ZGVGBfoPq92ThW1QFrZBWdgGZWEblIVtUBa2QVnYBmVhG1RW2MszM7S9ve3RZipFv6anqflqsWfOXtPMQD85sSi1XLviGVOVE+xIaJnaSkt4MdFo61tyolGKr61RU3GRZ95eUl5hry8tUfXZM56xjvJHlHQc8nV1esb2kozAxj+MoZzoY/+LcMeXFwo9/1UZhQ2byuNHafTdW4qGw7S1ucl13YnFaLilmR4e3O/O6ays4LIEGyi2ukL99XWuzfPTJykwMswZgzVSGxu0MDlBtYVnqfXOLV5zqrcn7Rx1589RJBSicHCWKo4dSRtb8E3yGGywB86YWF+nra0t3n91YZ7a75e69l1PKimVTNJExwcKz86yHWyenTpB5YcPcRbjDDhb0knQWFsr/TABWy6PA6CkJCIRmhkapPZ7d+nd7Zs0N/6NYeECsP9Y9oiSiQQt+v08DiEqAL+p+DLDAFgcfLDxFR++r7aa1hYXyd/TzSBDgZ/8DafIOXpfPKfNZJI24nF6X3Lb/d9YdInfFOyBb393Fz/scCb2/lTxmEHCsQgC2AhsrLU45ee7ADTOhnX0+eFgkOLra7sHGxvjwVyZm+Mowcb4B8+rcwEQj+j3vs/8Pfy6mZ3z5sb1NDuJRskUOEwdV9ceedNCKcdh58p4cGyUHQZnq+/HQEM9Oxe2OAugzI5+Tcu0hksXORvhRJxDYC/4fGl2Elg7zc8bbL3tE2ETNQV1ufD+RhZfxHHo59AQp7Vuj8ui/iMaO6sqPM6DBJqsKdH7rb2NoUvKc5b4fO43wANiX021Z03MwxpYS2Cj21Jtss3PG+xMrZ9eVpDWSPX46iqnmuoUAQMAX+pq3JqNEoOI+lj20F0HtTk4NsapDRtAwLpq2UAdlmwDBGQPIg/lBJdWI3n8QzvPQVYBlpQ0VeoDJ7Bhr9rkOl8fU5UTbL2MZFJgZITrJkoG6hw2hoMAVmCrQtS23b3DkYxURz3XbbAn9/OxKNdySV9EF+Z0P63i6F368Z3H5KHEA4qaL07AnGyRqUe2DjvbfKOwM9kBNh4agQ3Aar2DpFeXy+ndBIQHVV1boM5PTjAkgBVb7IUHFJ2E1GH8z1azxWE7wTZWs3WImSQv/fTnXn4AcWhENaLd7QZ6uhmEdBrIgFAgwJfAZQCEM+FvRwMbtFZwBjJH3Q/fUmYwT/7DeXgXcBbVCeoZc+lGdNg7dSMr83N8fqOw0WcjfdF7ok4jitBjqw+kW48Tf2wAK7K87NZsvab/6WUd7mPVmg396xom0/7DDg7F/qoTZP1c+2wdNpSpz8bDjODIC2yr/MnCNigL26AsbIOysA3KwjYoC9ugLGyDsrANysI2KAvboH4DILUin5NKqj8AAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NTypeInto.Target>
+                        <uix:NTypeInto.VerifyOptions>
+                          <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          </uix:VerifyExecutionTypeIntoOptions>
+                        </uix:NTypeInto.VerifyOptions>
+                      </uix:NTypeInto>
+                      <ui:LogMessage DisplayName="Log Message : Entered Password" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Trace" Message="[&quot;[Open]-[Entered Password]=[Success]&quot;]" />
+                      <ui:LogMessage DisplayName="Log Message : Clicked Login" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_8" Level="Trace" Message="[&quot;[Open]-[Clicked Login Button]=[Success]&quot;]" />
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DelayBefore="[CDbl(in_Config(&quot;Delays&quot;).ToString)]" DisplayName="Click 'Log In'" sap:VirtualizedContainerService.HintSize="449.6,225.6" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="be4660c7-8bad-40b6-8149-24abd85b9c37" Version="V4">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CVScreenId="30c81e75-d725-4053-8d8c-3dff8dc89753" ContentHash="k87ZtSUKmk2mbn4vIXadfw" CvElementArea="859, 838, 220, 53" CvTextArea="941, 855, 53, 20" CvTextArgument="Log In" CvType="Button" DesignTimeRectangle="862, 840, 215, 50" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='button-component icons-with-text  size-big mode-solid contained login-button' aaname='Log In' check:text='Log In' /&gt;" Guid="9f5d7652-74ff-4cfb-9f5f-4de43492f383" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAANsAAAA2CAYAAABOWewcAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAMsSURBVHhe7dq/SxthGMBxV3VzcnJO+h/0LxBHB3ehINRNKFQ6dXCo+DcUMnSxoNTNUTplFLIEIQS0YNBWLsFrTo15ypt7z+TyJjE/fJ9G+AY+Q++ee8/hvrxe7EwmkxEA/s10HwDghxPbRmZJDrILUsjOSzE7B2AEphvTj+mou61UbLvZRediAOMxPfWMzZSYHp51LgbwnHQ3nTvcU2xm63MvBDAJ05UTW/sdjR0NmFzckenKic0dBvASiA1QQmyAEmIDlBAboITYACXEBighNkAJsQFKiA1QQmyAEmIDlBAboITYvNmWsCatz2N+u8d5XUEp/lmklHPOQQexeUNsSCM2b4gNacTmDbEhjdi8GSG25S2pFiry2LBBmGsqp1Ldeds1uyp/8uX2XBTI3dGWVG1Ig+7jxtb++VprnAXSTNatlSX8uuqsgckQmzdDxra8LeGNfcgbdWmGdWlG9t8SSLj3xs6uSHBWT06IRPGsSHt+0H0GxdaM6u17J8E1ihK8c9fB+IjNm+Fiu/xZiYeiogSbyfFVCUo2rOtjuTTHPh3Lg+3g/mhdSvb6i2+n0rTHB91nUGxSy8v1mp3d/CH39vDdd3cdjI/YvBkmthWp/Ypnmqe76XN7J/LYOlOR249zcn5cjgfDvPxOrbEut9fP3WdwbOnrOn69PHTXwfiIzZt+D/OQM2v7docJJPwyJ1f5IB6snchV1zpJSM4aPWaI7f8hNm/6PcydXmJnG+Y+xDYNiM2bfg9z2tM7W6Ms1XHe2Q6LE7+zEZsOYvOm4wuIfh/z4E/Bt5HEpoPYvBkyNjM77t/ZwopEL/B3NmLTQWyvyPmH93KRfEWf2NyXextflHOvwfQgtlfjs/wN46hav2paT58b91tKTBdie0XKOzkJS0HHO138X7YeCvtSWXbnMV2IDVBCbIASYgOUEBughNgAJcQGKCE2QAmxAUqIDVBCbIASYgOUOLEVsvP25KwzDGBUcUemKye2g+xCjwsATMJ05cS2kVnqGmSHA0aX7sZ05cRm7GYXe1wMYBymp86+UrElO5zZ+trvcACGZbox/XTuaH1jA+AHsQFK/gESWsZzlxTm9gAAAABJRU5ErkJggg==" InformativeScreenshot="28a0bbcd575b0e98d84ecab3b8a7a227.png" IsResponsive="True" Reference="uKr98G-8H0W1KiGgixwOQA/ZqLAXYOKU0W_AN6lAOyxQA" ScopeSelectorArgument="[brswLogin.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                <uix:Target CVScreenId="30c81e75-d725-4053-8d8c-3dff8dc89753" CvElementArea="859, 838, 220, 53" CvTextArea="941, 855, 53, 20" CvTextArgument="Log In" CvType="Button" DesignTimeRectangle="944, 852, 50, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='P' type='' class='button-text' aaname='Log In' check:text='Log In' /&gt;" Guid="6995138a-0a11-4d1b-9ab7-479ee6ceee0c" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADYAAAAeCAYAAABnuu2GAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHXSURBVFhH7ZaxasJQFIad8ybtG/QJxNHBXehUN6FQ6dTBocVnKDh0sYPUzVE6ZRRcghACWjBoK9fgbaLG/EVz06ipqYlJ2kgu/EPO/c8590tyb5ISzjicolK7gVNRAhY3JWBxUwIWN22AlUAVrMeSLzmMUYuI5logVh1zhygBi1oJ2B75A0sXMenIWOqs+SpHbmNSvtjxZvHBS7ZPI5g1ipiwRbv1cYLZ61vX6BIYVl1FAn3MbuV7B0uXQMesoK7CoCoMjV2DgFbOmTcD0lWtCUAzvYDtd+vjBmZoqt3bgtMFkMsjwAavsmnSBJCCFc+CiAxi1MRgFbttYsF6zht5iCy//9SGweJufdzAoPAY5Zi38II5C8+e7XyPYBkob6bHaD9sz1VaWK5nZExvOPSakmmkPN63auQxHf3Wxx1sO2/jFa3b+R7BXDy5GrtzBPSew5AnplFpYbhTx1q0o8YPnojAgnhih/SJHGxjj+kSJn72WF04eo/5Bts7Vk3+wakYDtjK6/c7RmVoAXzHPIIFr971FfrWsWypUMOcgWpVZ05QChHsDp/UBFi/rkzfY+w8LYNUiGAcpHIVVCQbe9D8rVp0apDTTn+QChXsL5WAxU0JWNx0smBflGjtIrxcU7IAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:NClick.Target>
+                        <uix:NClick.VerifyOptions>
+                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionOptions.Retry>
+                            <uix:VerifyExecutionOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionOptions.Timeout>
+                          </uix:VerifyExecutionOptions>
+                        </uix:NClick.VerifyOptions>
+                      </uix:NClick>
+                      <Assign DisplayName="Assign : Screenshot File Name Login" sap:VirtualizedContainerService.HintSize="449.6,114.4" sap2010:WorkflowViewState.IdRef="Assign_2">
+                        <Assign.To>
+                          <OutArgument x:TypeArguments="x:String">[strFileName]</OutArgument>
+                        </Assign.To>
+                        <Assign.Value>
+                          <InArgument x:TypeArguments="x:String">[in_Config("Screenshot_Name_Success").ToString.Replace("&lt;ProcessName&gt;","Open_Application_Login").Replace("&lt;Date&gt;",DateTime.UtcNow.ToString("dd_MM_yyyy_hhmmss"))]</InArgument>
+                        </Assign.Value>
+                      </Assign>
+                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="TakeScreenshot - Login" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_6" UnSafe="False" WorkflowFileName="Framework\TakeScreenshot.xaml">
+                        <ui:InvokeWorkflowFile.Arguments>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_Folder">[in_Config("Screenshot_Path_Success").ToString.Replace("&lt;date&gt;",Now.ToString("dd_MM_yyyy"))]</InArgument>
+                          <InOutArgument x:TypeArguments="x:String" x:Key="io_FilePath">[strFileName]</InOutArgument>
+                        </ui:InvokeWorkflowFile.Arguments>
+                      </ui:InvokeWorkflowFile>
+                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="ElementExists - Dashboard" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="Framework\ElementExists.xaml">
+                        <ui:InvokeWorkflowFile.Arguments>
+                          <InOutArgument x:TypeArguments="x:Boolean" x:Key="io_boolElementFound">[boolDashboardFound]</InOutArgument>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_strSelector">&lt;html app='chrome.exe' title='Welcome to Volt CRM' /&gt;&lt;webctrl aria-label='Create' tag='BUTTON' /&gt;</InArgument>
+                          <InArgument x:TypeArguments="x:Int32" x:Key="in_intTimeout">3000</InArgument>
+                        </ui:InvokeWorkflowFile.Arguments>
+                      </ui:InvokeWorkflowFile>
+                      <ui:LogMessage DisplayName="Log Message : Main Dashboard Exists" sap:VirtualizedContainerService.HintSize="449.6,176" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Trace" Message="[&quot;[Open]-[Dashbord Found &quot;+boolDashboardFound.ToString+&quot;=[Success]&quot;]" />
+                      <If Condition="[boolDashboardFound]" DisplayName="If Dashboard Exists?" sap:VirtualizedContainerService.HintSize="449.6,564" sap2010:WorkflowViewState.IdRef="If_2">
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,227.2" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:LogMessage DisplayName="Log Message : Dashboard Page Exists" sap:VirtualizedContainerService.HintSize="382.4,167.2" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Trace" Message="[&quot;[Open]-[Dashbord Found &quot;+boolDashboardFound.ToString+&quot;=[Success]&quot;]" />
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,173.6" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Throw DisplayName="Throw System Exception" Exception="[New SystemException(&quot;Dashboard Page Not Found&quot;)]" sap:VirtualizedContainerService.HintSize="382.4,113.6" sap2010:WorkflowViewState.IdRef="Throw_2" />
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                    </Sequence>
+                  </PickBranch>
+                  <PickBranch DisplayName="PickBranch -- Dashborard Page" sap:VirtualizedContainerService.HintSize="539.2,3465.6" sap2010:WorkflowViewState.IdRef="PickBranch_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <PickBranch.Trigger>
+                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="ElementExists - DashboardAlreadyExists" sap:VirtualizedContainerService.HintSize="334.4,144" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Framework\ElementExists.xaml">
+                        <ui:InvokeWorkflowFile.Arguments>
+                          <InOutArgument x:TypeArguments="x:Boolean" x:Key="io_boolElementFound">[boolDashboardFound]</InOutArgument>
+                          <InArgument x:TypeArguments="x:String" x:Key="in_strSelector">&lt;html app='chrome.exe' title='Welcome to Volt CRM' /&gt;&lt;webctrl aria-label='Create' tag='BUTTON' /&gt;</InArgument>
+                          <InArgument x:TypeArguments="x:Int32" x:Key="in_intTimeout">3000</InArgument>
+                        </ui:InvokeWorkflowFile.Arguments>
+                      </ui:InvokeWorkflowFile>
+                    </PickBranch.Trigger>
+                    <If Condition="[boolDashboardFound]" DisplayName="If Dashboard Page Exists?" sap:VirtualizedContainerService.HintSize="449.6,539.2" sap2010:WorkflowViewState.IdRef="If_1">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="416,227.2" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log Message : Dashboard Exists" sap:VirtualizedContainerService.HintSize="382.4,167.2" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Trace" Message="[&quot;[Open]-[Dashbord Found &quot;+boolDashboardFound.ToString+&quot;=[Success]&quot;]" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,173.6" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Throw DisplayName="Throw System Exception Page Not Found" Exception="[New SystemException(&quot;Dashboard Page Not Found&quot;)]" sap:VirtualizedContainerService.HintSize="382.4,113.6" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                  </PickBranch>
+                </Pick>
+                <Assign DisplayName="Assign : Screenshot File Name Dashboard" sap:VirtualizedContainerService.HintSize="1205.6,114.4" sap2010:WorkflowViewState.IdRef="Assign_3">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:String">[strFileName]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:String">[in_Config("Screenshot_Name_Success").ToString.Replace("&lt;ProcessName&gt;","Open_Application_Dashboard").Replace("&lt;Date&gt;",DateTime.UtcNow.ToString("dd_MM_yyyy_hhmmss"))]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="TakeScreenshot - DashboardFound" sap:VirtualizedContainerService.HintSize="1205.6,168.8" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_7" UnSafe="False" WorkflowFileName="Framework\TakeScreenshot.xaml">
+                  <ui:InvokeWorkflowFile.Arguments>
+                    <InArgument x:TypeArguments="x:String" x:Key="in_Folder">[in_Config("Screenshot_Path_Success").ToString.Replace("&lt;date&gt;",Now.ToString("dd_MM_yyyy"))]</InArgument>
+                    <InOutArgument x:TypeArguments="x:String" x:Key="io_FilePath">[strFileName]</InOutArgument>
+                  </ui:InvokeWorkflowFile.Arguments>
+                </ui:InvokeWorkflowFile>
+              </Sequence>
+            </ActivityAction>
+          </uix:NApplicationCard.Body>
+          <uix:NApplicationCard.TargetApp>
+            <uix:TargetApp Area="-9, -9, 1938, 1158" BrowserType="Chrome" ContentHash="IdCGXSEEOk-O2FlasBFFyA" IconBase64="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" InformativeScreenshot="ad3193016c7457ff8a4f03bd26d35c16.jpg" Reference="uKr98G-8H0W1KiGgixwOQA/86OlIKtTSkajFEo0VQYoTA" Selector="&lt;html app='chrome.exe' title='Login' /&gt;" Title="Login" Url="https://www.voltmscrm.com/v2/login?ref=/v2/" Version="V1" />
+          </uix:NApplicationCard.TargetApp>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </uix:NApplicationCard>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="1276,23.2" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Catch Body 001" sap:VirtualizedContainerService.HintSize="467.2,572" sap2010:WorkflowViewState.IdRef="Sequence_17">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log Message : Open Application Exception" sap:VirtualizedContainerService.HintSize="433.6,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Error" Message="[&quot;[Open]-[Exception occured during process : &quot;+exception.Message+&quot;]=[Failed]&quot;]" />
+              <Assign DisplayName="Assign : Screenshot File Name Exception" sap:VirtualizedContainerService.HintSize="433.6,113.6" sap2010:WorkflowViewState.IdRef="Assign_1">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[strFileName]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[in_Config("Screenshot_Name_Failed").ToString.Replace("&lt;ProcessName&gt;","Open_Application_Login").Replace("&lt;Date&gt;",DateTime.UtcNow.ToString("dd_MM_yyyy_hhmmss"))]</InArgument>
+                </Assign.Value>
+              </Assign>
+              <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="TakeScreenshot - Exception 001 - Application" sap:VirtualizedContainerService.HintSize="433.6,176" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_5" UnSafe="False" WorkflowFileName="Framework\TakeScreenshot.xaml">
+                <ui:InvokeWorkflowFile.Arguments>
+                  <InArgument x:TypeArguments="x:String" x:Key="in_Folder">[in_Config("Screenshot_Path_Failed").ToString.Replace("&lt;date&gt;",Now.ToString("dd_MM_yyyy"))]</InArgument>
+                  <InOutArgument x:TypeArguments="x:String" x:Key="io_FilePath">[strFileName]</InOutArgument>
+                </ui:InvokeWorkflowFile.Arguments>
+              </ui:InvokeWorkflowFile>
+              <Rethrow DisplayName="Rethrow Same Exception 001" sap:VirtualizedContainerService.HintSize="433.6,48" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+    </TryCatch>
+    <ui:LogMessage DisplayName="Log Message : Open Application End" sap:VirtualizedContainerService.HintSize="1309.6,165.6" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Trace" Message="[&quot;[Open]-[Open Application Ended]=[Success]&quot;]" />
+  </Sequence>
+</Activity>

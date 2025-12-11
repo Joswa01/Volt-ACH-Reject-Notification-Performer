@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="62oiHDCdH0CrB34XZp7ubg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080113228/details" CVScreenId="13326071-7dc6-4d03-9b75-934b2d79176c" CvElementArea="711, 642, 109, 44" CvTextArea="762, 656, 38, 15" CvTextArgument="Prev" CvType="Button" DesignTimeRectangle="711, 641, 110, 44" DesignTimeScaleFactor="1.25" ElementType="Button" Guid="fd1bc53f-893b-4a68-adc8-33ba94dc36b2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BENEDICTUS A/C REFRIGERATION' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4facee642ae2d457e6dc256894297c1f.png" xmlns="">0jrcVMQYTSk2cUKrJxOj_nQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="px1pqUKwAkKYMlIJNGnnSg" Reference="uKr98G-8H0W1KiGgixwOQA/pSI1PEWiOE6dEzet7Wl9Vg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080114994/details" CVScreenId="caf76943-4ac8-4c5a-963b-5364056e2bb4" CvElementArea="1137, 307, 212, 35" CvType="InputBox" DesignTimeRectangle="1138, 309, 210, 32" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzyAccuracy="0.82" FuzzySelectorArgument="&lt;webctrl type='' parentid='layout-container' tag='DIV' class='select-prefix__control css-13cymwt-control' aaname='' /&gt;" Guid="d6c4595e-3e00-4fb5-9bff-a14d2456b907" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="[brswElement.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="caf76943-4ac8-4c5a-963b-5364056e2bb4" CvTextArea="354, 316, 209, 16" CvTextArgument="Volume and Transactions" CvType="Text" DesignTimeRectangle="356, 313, 206, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='widget-title' parentid='layout-container' tag='SPAN' type='' aaname='Volume and Transactions' check:innerText='Volume and Transactions' /&gt;" Guid="5bd5f334-f016-40ad-8c51-666342a253b4" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fac866f3616a886667f78ec42d67e8c4.png" xmlns="">0WCCpTP5Rg06y_CtzGEnthw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

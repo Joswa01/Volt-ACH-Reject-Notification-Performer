@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PD-pNoStJ0S2CWH8nBO6xA" Reference="uKr98G-8H0W1KiGgixwOQA/iwl6hiZDM0CbNHAj8bHY4g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/merchant/513323080120728/details" CVScreenId="21cd4a75-6386-446e-8d94-35f3a889bb6c" CvTextArea="355, 313, 126, 17" CvTextArgument="Helpdesk Tickets" CvType="Text" DesignTimeRectangle="356, 309, 125, 24" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' tag='DIV' type='' class='shared-table-title__title' aaname='Helpdesk Tickets' check:innerText='Helpdesk Tickets' /&gt;" Guid="e871ad2b-b8c1-4629-bbab-c29cec54b7ed" ScopeSelectorArgument="[brswElement.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="21cd4a75-6386-446e-8d94-35f3a889bb6c" CvTextArea="1071, 262, 80, 17" CvTextArgument="Tickets (0)" CvType="Text" DesignTimeRectangle="1073, 259, 78, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Tickets (0)' class='tab-bar-item-component-legacy__text' type='' parentid='layout-container' tag='SPAN' check:innerText='Tickets (0)' /&gt;" Guid="ff4df37e-91b4-4d8f-a554-5d11b81cda93" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="55bd1cdd103d558e2bb940ac274dcd25.png" xmlns="">0PPHSwKuzTkelSoWkW26_1g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

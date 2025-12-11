@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Tickets",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Zau5KVvY5E6iWAv2iwoawg",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/Zau5KVvY5E6iWAv2iwoawg",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/Vam6fyUPPUKih3RHEatpHQ",
+  "Created": "2025-12-09T08:56:01.8945541Z",
+  "Updated": "2025-12-09T08:56:01.8945541Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

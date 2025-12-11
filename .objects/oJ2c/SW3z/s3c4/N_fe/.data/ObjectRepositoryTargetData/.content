@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hJc2iyzLAU28N5Iw94H5Kw" Reference="uKr98G-8H0W1KiGgixwOQA/N_feqx2Rk0aeWME8Ospn6A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/helpdesk/ticket/52818" CVScreenId="024cffc4-e0e5-48cc-ba91-7c82a2801f28" CvElementArea="1674, 887, 190, 44" CvType="Button" DesignTimeRectangle="1676, 890, 186, 40" DesignTimeScaleFactor="1.25" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Add Comment' tag='BUTTON' type='button' class='button-component icons-with-text  size-small mode-light-blue contained ' aaname='Add Comment' check:innerText='Add Comment' /&gt;" Guid="67d3555d-7201-4d49-aa65-4a307a7fff0b" ScopeSelectorArgument="[brswAddCommnet.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="024cffc4-e0e5-48cc-ba91-7c82a2801f28" CvElementArea="1674, 887, 190, 44" CvTextArea="1722, 900, 121, 16" CvTextArgument="Add Comment" CvType="Button" DesignTimeRectangle="1725, 897, 118, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Add Comment' class='button-text' parentid='layout-container' tag='P' type='' check:innerText='Add Comment' /&gt;" Guid="9103e613-298c-4d6f-af98-8a38b8bed948" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8277f26ee2fce37405a8017d9ffe4f40.png" xmlns="">0FxqTcVrwcUa6lBy51wpWRQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

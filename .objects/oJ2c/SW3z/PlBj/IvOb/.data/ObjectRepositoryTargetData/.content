@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="htnXGFfqnUG1fzGqjj2W2A" Reference="uKr98G-8H0W1KiGgixwOQA/IvObicGUsUelnptgWHIE-Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="voltmscrm.com/v2/helpdesk/new" CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvElementArea="486, 760, 746, 33" CvType="InputBox" DesignTimeRectangle="488, 761, 745, 32" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='INPUT' class='form-field-input' placeholder='Enter Subject' aaname='' /&gt;" Guid="8618c217-6f45-422e-89e9-720b60f31bff" IsResponsive="True" ScopeSelectorArgument="[brswTicketScreen.Selector.Text]" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="19de62fa-5f47-4327-942b-61a7c438a721" CvTextArea="355, 770, 52, 16" CvTextArgument="Subject:" CvType="Text" DesignTimeRectangle="356, 768, 51, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='Subject:' check:innerText='Subject:' /&gt;" Guid="c074a02a-c9b7-40a0-a0f9-0faa31ed2f3f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1ad8f0fa3eb83d6d1f67df2ce8769773.png" xmlns="">0y4XsSIXVFUKQG2LE3HltZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

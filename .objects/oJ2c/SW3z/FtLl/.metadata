@@ -1,0 +1,16 @@
+﻿{
+  "Name": "MyMerchants",
+  "Description": "My Merchant Page",
+  "Type": "Screen",
+  "Id": "FtLl7DTZUEacS4Rw3O66pA",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/FtLl7DTZUEacS4Rw3O66pA",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/SW3z1yRbSEOBD-vdEOiG1Q",
+  "Created": "2025-11-18T11:55:32.1440039Z",
+  "Updated": "2025-11-18T13:24:54.1670279Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

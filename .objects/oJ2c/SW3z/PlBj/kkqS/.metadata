@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ticket Type",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "kkqS5NkOME-QbyBlhd6Jrw",
+  "Reference": "uKr98G-8H0W1KiGgixwOQA/kkqS5NkOME-QbyBlhd6Jrw",
+  "ParentRef": "uKr98G-8H0W1KiGgixwOQA/PlBj3z97yUu4GfLGUmqB2Q",
+  "Created": "2025-12-03T05:15:49.8441609Z",
+  "Updated": "2025-12-03T05:15:49.8441609Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
